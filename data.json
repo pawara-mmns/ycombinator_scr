@@ -509818,5 +509818,11 @@
         "url": "https://github.com/googlecolab/colabtools/issues/6377",
         "timestamp": "2026-12-08T15:20:15.929609",
         "source": "Hacker News"
+    },
+    {
+        "title": "Faster .NET Regex but I/O surface is UTF-8",
+        "url": "https://github.com/Lokad/utf8regex",
+        "timestamp": "2026-12-08T15:20:15.929641",
+        "source": "Hacker News"
     }
 ]
