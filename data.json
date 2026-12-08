@@ -509638,5 +509638,11 @@
         "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
         "timestamp": "2026-12-08T15:20:15.686607",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "timestamp": "2026-12-08T15:20:15.686643",
+        "source": "Hacker News"
     }
 ]
