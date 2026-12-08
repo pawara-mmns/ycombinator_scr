@@ -509746,5 +509746,11 @@
         "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
         "timestamp": "2026-12-08T15:20:15.686991",
         "source": "Hacker News"
+    },
+    {
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
+        "timestamp": "2026-12-08T15:20:15.687012",
+        "source": "Hacker News"
     }
 ]
