@@ -509788,5 +509788,11 @@
         "url": "https://developers.cloudflare.com/r2/pricing/",
         "timestamp": "2026-12-08T15:20:15.929502",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: TypePHP, bringing true reified Generics in PHP",
+        "url": "https://github.com/typephp-php/typephp",
+        "timestamp": "2026-12-08T15:20:15.929527",
+        "source": "Hacker News"
     }
 ]
