@@ -509806,5 +509806,11 @@
         "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
         "timestamp": "2026-12-08T15:20:15.929567",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Deedglass – an agent said it updated 1 row; Postgres changed 301",
+        "url": "https://github.com/deedglass/deedglass",
+        "timestamp": "2026-12-08T15:20:15.929588",
+        "source": "Hacker News"
     }
 ]
