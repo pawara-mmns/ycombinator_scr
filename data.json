@@ -509800,5 +509800,11 @@
         "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
         "timestamp": "2026-12-08T15:20:15.929547",
         "source": "Hacker News"
+    },
+    {
+        "title": "Firefox 162 fixes 114 security vulnerabilities, 26 found by OpenAI",
+        "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-136/",
+        "timestamp": "2026-12-08T15:20:15.929567",
+        "source": "Hacker News"
     }
 ]
