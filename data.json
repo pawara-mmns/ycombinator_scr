@@ -509740,5 +509740,11 @@
         "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
         "timestamp": "2026-12-08T15:20:15.686970",
         "source": "Hacker News"
+    },
+    {
+        "title": "Chrome Prerendering Is Weird",
+        "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+        "timestamp": "2026-12-08T15:20:15.686991",
+        "source": "Hacker News"
     }
 ]
