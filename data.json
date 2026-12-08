@@ -509812,5 +509812,11 @@
         "url": "https://github.com/deedglass/deedglass",
         "timestamp": "2026-12-08T15:20:15.929588",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why am I unable to connect to a (Google Colab) runtime?",
+        "url": "https://github.com/googlecolab/colabtools/issues/6377",
+        "timestamp": "2026-12-08T15:20:15.929609",
+        "source": "Hacker News"
     }
 ]
