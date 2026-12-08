@@ -509590,5 +509590,11 @@
         "url": "https://shaderkit.com/app",
         "timestamp": "2026-05-15T23:28:45.709102",
         "source": "Hacker News"
+    },
+    {
+        "title": "HashiCorp Has Been Breached",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "timestamp": "2026-12-08T15:20:15.686428",
+        "source": "Hacker News"
     }
 ]
