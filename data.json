@@ -510262,5 +510262,11 @@
         "url": "https://semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
         "timestamp": "2026-12-09T01:22:00.751856",
         "source": "Hacker News"
+    },
+    {
+        "title": "Custom inference engine for unlocked CMP170hx (Rust)",
+        "url": "https://news.ycombinator.com/item?id=50816669",
+        "timestamp": "2026-12-09T01:22:00.751912",
+        "source": "Hacker News"
     }
 ]
