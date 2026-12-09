@@ -510460,5 +510460,11 @@
         "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
         "timestamp": "2026-12-09T13:01:57.938630",
         "source": "Hacker News"
+    },
+    {
+        "title": ".NET Framework 4.8 and 4.8.1 vulnerability 9.8",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-142748",
+        "timestamp": "2026-12-09T13:01:57.938647",
+        "source": "Hacker News"
     }
 ]
