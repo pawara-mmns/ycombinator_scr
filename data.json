@@ -510466,5 +510466,11 @@
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-142748",
         "timestamp": "2026-12-09T13:01:57.938647",
         "source": "Hacker News"
+    },
+    {
+        "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+        "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/",
+        "timestamp": "2026-12-09T13:01:57.938662",
+        "source": "Hacker News"
     }
 ]
