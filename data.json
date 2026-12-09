@@ -510292,5 +510292,11 @@
         "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
         "timestamp": "2026-12-09T13:01:57.706441",
         "source": "Hacker News"
+    },
+    {
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+        "timestamp": "2026-12-09T13:01:57.706488",
+        "source": "Hacker News"
     }
 ]
