@@ -510520,5 +510520,11 @@
         "url": "https://www.bbc.co.uk/news/articles/c9n70pm77246o",
         "timestamp": "2026-12-09T13:01:57.938779",
         "source": "Hacker News"
+    },
+    {
+        "title": "Android 18 will get OpenJDK 25 compatibility as ART baseline",
+        "url": "https://developer.android.com/about/versions/18/features-and-changes",
+        "timestamp": "2026-12-09T13:01:57.938794",
+        "source": "Hacker News"
     }
 ]
