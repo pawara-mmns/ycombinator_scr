@@ -510070,5 +510070,11 @@
         "url": "https://news.ycombinator.com/item?id=50779728",
         "timestamp": "2026-12-09T01:22:00.491675",
         "source": "Hacker News"
+    },
+    {
+        "title": "Every infra tool eventually hosts a Minecraft server",
+        "url": "https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/",
+        "timestamp": "2026-12-09T01:22:00.491747",
+        "source": "Hacker News"
     }
 ]
