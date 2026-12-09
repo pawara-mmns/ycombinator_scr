@@ -510154,5 +510154,11 @@
         "url": "https://www.youtube.com/watch?v=VR3pgkE6YLA",
         "timestamp": "2026-12-09T01:22:00.751226",
         "source": "Hacker News"
+    },
+    {
+        "title": "I3-style workspaces in COSMIC, without patching the compositor",
+        "url": "https://felix-knorr.net/posts/2026-12-08-i3-style-workspaces-in-cosmic.html",
+        "timestamp": "2026-12-09T01:22:00.751258",
+        "source": "Hacker News"
     }
 ]
