@@ -510268,5 +510268,11 @@
         "url": "https://news.ycombinator.com/item?id=50816669",
         "timestamp": "2026-12-09T01:22:00.751912",
         "source": "Hacker News"
+    },
+    {
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "timestamp": "2026-12-09T13:01:57.706353",
+        "source": "Hacker News"
     }
 ]
