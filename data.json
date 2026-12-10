@@ -511072,5 +511072,11 @@
         "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
         "timestamp": "2026-12-10T19:34:33.005816",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Pqcard: post-quantum SSH keys on a USB smart card",
+        "url": "https://github.com/gjolly/pqcard",
+        "timestamp": "2026-12-10T19:34:33.005847",
+        "source": "Hacker News"
     }
 ]
