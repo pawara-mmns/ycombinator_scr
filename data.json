@@ -510700,5 +510700,11 @@
         "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
         "timestamp": "2026-12-10T04:05:17.115757",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zerostack Client SDK – the Unix-like library for building agents",
+        "url": "https://crates.io/crates/zerostack-client-sdk",
+        "timestamp": "2026-12-10T04:05:17.115788",
+        "source": "Hacker News"
     }
 ]
