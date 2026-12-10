@@ -511066,5 +511066,11 @@
         "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
         "timestamp": "2026-12-10T19:34:32.803564",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cryptography for normies – A brief primer on keys, tactics, and threats",
+        "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+        "timestamp": "2026-12-10T19:34:33.005816",
+        "source": "Hacker News"
     }
 ]
