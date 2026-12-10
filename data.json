@@ -510652,5 +510652,11 @@
         "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
         "timestamp": "2026-12-10T04:05:17.115477",
         "source": "Hacker News"
+    },
+    {
+        "title": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+        "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+        "timestamp": "2026-12-10T04:05:17.115511",
+        "source": "Hacker News"
     }
 ]
