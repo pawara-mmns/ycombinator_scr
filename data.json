@@ -511234,5 +511234,11 @@
         "url": "https://heavisidetechnologies.com/",
         "timestamp": "2026-12-10T19:34:33.006241",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rust Tokio Mutex vs. Std Mutex: It's Not about Performance",
+        "url": "https://pdiffley.dev/blog/rust_tokio_vs_std_mutex",
+        "timestamp": "2026-12-10T19:34:33.006256",
+        "source": "Hacker News"
     }
 ]
