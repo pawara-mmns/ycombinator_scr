@@ -510544,5 +510544,11 @@
         "url": "https://soghoian.net/blog/internet-needs-new-locks/",
         "timestamp": "2026-12-10T04:05:17.114839",
         "source": "Hacker News"
+    },
+    {
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+        "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "timestamp": "2026-12-10T04:05:17.114899",
+        "source": "Hacker News"
     }
 ]
