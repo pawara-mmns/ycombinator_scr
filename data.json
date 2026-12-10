@@ -510862,5 +510862,11 @@
         "url": "https://technop.org/blog/tpde/",
         "timestamp": "2026-12-10T04:05:17.182090",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building Persistent Agents",
+        "url": "https://www.langchain.com/blog/building-persistent-agents",
+        "timestamp": "2026-12-10T04:05:17.182122",
+        "source": "Hacker News"
     }
 ]
