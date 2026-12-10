@@ -510856,5 +510856,11 @@
         "url": "https://abcnews.com/Business/wireStory/house-passes-bill-curb-stock-trading-government-officials-138802825",
         "timestamp": "2026-12-10T04:05:17.182058",
         "source": "Hacker News"
+    },
+    {
+        "title": "Making Rustc Faster with TPDE",
+        "url": "https://technop.org/blog/tpde/",
+        "timestamp": "2026-12-10T04:05:17.182090",
+        "source": "Hacker News"
     }
 ]
