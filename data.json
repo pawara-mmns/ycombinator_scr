@@ -511126,5 +511126,11 @@
         "url": "https://privatebank.jpmorgan.com/nam/en/insights/latest-and-featured/eotm/the-wages-of-sin",
         "timestamp": "2026-12-10T19:34:33.005970",
         "source": "Hacker News"
+    },
+    {
+        "title": "Using typing in Python leads to different sorts of code",
+        "url": "https://utcc.utoronto.ca/~cks/space/blog/python/TypeHintsDifferentCode",
+        "timestamp": "2026-12-10T19:34:33.005984",
+        "source": "Hacker News"
     }
 ]
