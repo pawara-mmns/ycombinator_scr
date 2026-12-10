@@ -510868,5 +510868,11 @@
         "url": "https://www.langchain.com/blog/building-persistent-agents",
         "timestamp": "2026-12-10T04:05:17.182122",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: HimitsuObfuscator – a stable C/C++ obfuscator built on LLVM 17",
+        "url": "https://github.com/HimitsuShell/HimitsuObfuscator",
+        "timestamp": "2026-12-10T04:05:17.182158",
+        "source": "Hacker News"
     }
 ]
