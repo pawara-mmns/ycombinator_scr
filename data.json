@@ -510646,5 +510646,11 @@
         "url": "https://news.ycombinator.com/item?id=50820868",
         "timestamp": "2026-12-10T04:05:17.115445",
         "source": "Hacker News"
+    },
+    {
+        "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+        "timestamp": "2026-12-10T04:05:17.115477",
+        "source": "Hacker News"
     }
 ]
