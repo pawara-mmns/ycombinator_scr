@@ -511144,5 +511144,11 @@
         "url": "https://news.ycombinator.com/item?id=50842838",
         "timestamp": "2026-12-10T19:34:33.006013",
         "source": "Hacker News"
+    },
+    {
+        "title": "Where Rules, Tfidf, and Small Models Still Beat LLMs",
+        "url": "https://rex.mindmeld360.com/blog/rules-tfidf-vs-llms",
+        "timestamp": "2026-12-10T19:34:33.006026",
+        "source": "Hacker News"
     }
 ]
