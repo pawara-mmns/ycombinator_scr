@@ -510814,5 +510814,11 @@
         "url": "https://monovisions.com/vintage-oil-derricks-in-california-1920s-1930s/",
         "timestamp": "2026-12-10T04:05:17.181828",
         "source": "Hacker News"
+    },
+    {
+        "title": "From-scratch C++/CUDA engine for Qwen3.8-27B and Inkling 2 Mini on one RTX 4090",
+        "url": "https://github.com/tensorninja/ninfer-4090",
+        "timestamp": "2026-12-10T04:05:17.181866",
+        "source": "Hacker News"
     }
 ]
