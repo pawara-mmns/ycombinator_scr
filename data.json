@@ -511570,5 +511570,11 @@
         "url": "https://silentroom.media/the-craft/are-ai-detectors-accurate-how-they-get-it-wrong",
         "timestamp": "2026-12-11T09:51:42.377312",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unauthorized LLM Agent Deployment and Privilege Abuse in AI4Science HPC",
+        "url": "https://arxiv.org/abs/2612.13458",
+        "timestamp": "2026-12-11T09:51:42.377334",
+        "source": "Hacker News"
     }
 ]
