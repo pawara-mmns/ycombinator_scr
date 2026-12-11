@@ -511510,5 +511510,11 @@
         "url": "https://www.heise.de/en/news/Cyberattack-on-Kontist-Unknown-attackers-access-customer-accounts-11555810.html",
         "timestamp": "2026-12-11T09:51:42.377099",
         "source": "Hacker News"
+    },
+    {
+        "title": "AWS SES introduces Autonomous Replies to enable AI-powered email conversations",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/",
+        "timestamp": "2026-12-11T09:51:42.377132",
+        "source": "Hacker News"
     }
 ]
