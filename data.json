@@ -511354,5 +511354,11 @@
         "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
         "timestamp": "2026-12-11T09:51:42.145576",
         "source": "Hacker News"
+    },
+    {
+        "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+        "url": "https://thanosapollo.org/posts/romacs-intro/",
+        "timestamp": "2026-12-11T09:51:42.145596",
+        "source": "Hacker News"
     }
 ]
