@@ -511450,5 +511450,11 @@
         "url": "https://monid.ai/lp/free-social-api",
         "timestamp": "2026-12-11T09:51:42.376895",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why was the undefined opcode fault defined as a fault rather than a trap?",
+        "url": "https://devblogs.microsoft.com/oldnewthing/20261209-00/?p=112940/",
+        "timestamp": "2026-12-11T09:51:42.376916",
+        "source": "Hacker News"
     }
 ]
