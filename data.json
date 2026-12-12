@@ -512074,5 +512074,11 @@
         "url": "https://www.afp.com/en/contested-new-notre-dame-windows-unveiled-paris",
         "timestamp": "2026-12-12T17:40:55.701805",
         "source": "Hacker News"
+    },
+    {
+        "title": "RubyOS: A small x86-64 operating system written in Ruby with a graphical desktop",
+        "url": "https://github.com/Largo/rubyos",
+        "timestamp": "2026-12-12T17:40:55.701829",
+        "source": "Hacker News"
     }
 ]
