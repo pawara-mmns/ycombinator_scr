@@ -511840,5 +511840,11 @@
         "url": "https://pilgrima.ge/p/whoever-can-make-it",
         "timestamp": "2026-12-12T02:57:45.116279",
         "source": "Hacker News"
+    },
+    {
+        "title": "NemesIIS and Counter-Recon: C2 Access, Ransomware Keys, IOCs and More",
+        "url": "https://divert.cloud/blog/counter-recon-to-nemesiis-ransomware-keys",
+        "timestamp": "2026-12-12T02:57:45.116305",
+        "source": "Hacker News"
     }
 ]
