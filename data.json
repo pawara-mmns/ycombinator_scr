@@ -512032,5 +512032,11 @@
         "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
         "timestamp": "2026-12-12T17:40:54.875642",
         "source": "Hacker News"
+    },
+    {
+        "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+        "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+        "timestamp": "2026-12-12T17:40:54.875662",
+        "source": "Hacker News"
     }
 ]
