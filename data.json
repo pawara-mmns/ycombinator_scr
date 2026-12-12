@@ -511900,5 +511900,11 @@
         "url": "https://www.youtube.com/watch?v=2gvTAaBNaeo",
         "timestamp": "2026-12-12T02:57:45.116565",
         "source": "Hacker News"
+    },
+    {
+        "title": "Moat: Porting 100 CUDA Projects to ROCm with AI Agents",
+        "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html",
+        "timestamp": "2026-12-12T02:57:45.116590",
+        "source": "Hacker News"
     }
 ]
