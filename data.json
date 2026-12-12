@@ -511954,5 +511954,11 @@
         "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
         "timestamp": "2026-12-12T17:40:54.875218",
         "source": "Hacker News"
+    },
+    {
+        "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+        "url": "https://github.com/dadanobel/ptolemy",
+        "timestamp": "2026-12-12T17:40:54.875240",
+        "source": "Hacker News"
     }
 ]
