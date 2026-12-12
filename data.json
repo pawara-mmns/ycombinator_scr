@@ -511798,5 +511798,11 @@
         "url": "https://github.com/SudoDevStudio/astro-ai",
         "timestamp": "2026-12-12T02:57:45.116046",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Aizen – Post-quantum TLS reverse proxy, tunnel, and scanner in Rust",
+        "url": "https://github.com/aizen-rs/aizen",
+        "timestamp": "2026-12-12T02:57:45.116072",
+        "source": "Hacker News"
     }
 ]
