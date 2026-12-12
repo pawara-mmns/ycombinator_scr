@@ -511702,5 +511702,11 @@
         "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
         "timestamp": "2026-12-12T02:57:45.039364",
         "source": "Hacker News"
+    },
+    {
+        "title": "PostHog got attacked and what we're doing about it",
+        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+        "timestamp": "2026-12-12T02:57:45.039389",
+        "source": "Hacker News"
     }
 ]
