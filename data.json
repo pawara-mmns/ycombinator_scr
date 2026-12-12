@@ -512122,5 +512122,11 @@
         "url": "https://news.ycombinator.com/item?id=50867372",
         "timestamp": "2026-12-12T17:40:55.701974",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Instant Vim Keybind Search tool for beginners",
+        "url": "https://github.com/tanishenigma/yankr",
+        "timestamp": "2026-12-12T17:40:55.701994",
+        "source": "Hacker News"
     }
 ]
