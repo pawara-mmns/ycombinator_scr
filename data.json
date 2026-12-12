@@ -511792,5 +511792,11 @@
         "url": "https://deepown.app/",
         "timestamp": "2026-12-12T02:57:45.116019",
         "source": "Hacker News"
+    },
+    {
+        "title": "Visual editing for Astro, with no second source of truth",
+        "url": "https://github.com/SudoDevStudio/astro-ai",
+        "timestamp": "2026-12-12T02:57:45.116046",
+        "source": "Hacker News"
     }
 ]
