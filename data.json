@@ -512050,5 +512050,11 @@
         "url": "https://surveil.watch/",
         "timestamp": "2026-12-12T17:40:55.701706",
         "source": "Hacker News"
+    },
+    {
+        "title": "Avaje Jex 3.7 – Lightweight Java web framework built on the JDK HTTP server",
+        "url": "https://github.com/avaje/avaje-jex/releases/tag/3.7",
+        "timestamp": "2026-12-12T17:40:55.701740",
+        "source": "Hacker News"
     }
 ]
