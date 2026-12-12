@@ -512200,5 +512200,11 @@
         "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
         "timestamp": "2026-12-12T17:40:55.702248",
         "source": "Hacker News"
+    },
+    {
+        "title": "OCC without aborts: repairing acked writes",
+        "url": "https://www.pinecone.io/blog/materialized-writes/",
+        "timestamp": "2026-12-12T17:40:55.702267",
+        "source": "Hacker News"
     }
 ]
