@@ -512824,5 +512824,11 @@
         "url": "https://link.springer.com/article/10.1023/A:1008290415597",
         "timestamp": "2026-12-13T22:48:32.606048",
         "source": "Hacker News"
+    },
+    {
+        "title": "I got a persistent root shell on a security camera that survives factory resets",
+        "url": "https://www.hardbreak.wiki/projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico",
+        "timestamp": "2026-12-13T22:48:32.606079",
+        "source": "Hacker News"
     }
 ]
