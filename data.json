@@ -512296,5 +512296,11 @@
         "url": "https://rubycentral.org/news/an-agreement-and-whats-next/",
         "timestamp": "2026-12-13T07:04:36.733474",
         "source": "Hacker News"
+    },
+    {
+        "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+        "timestamp": "2026-12-13T07:04:36.733494",
+        "source": "Hacker News"
     }
 ]
