@@ -512572,5 +512572,11 @@
         "url": "https://news.ycombinator.com/item?id=50880426",
         "timestamp": "2026-12-13T22:48:32.342816",
         "source": "Hacker News"
+    },
+    {
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "timestamp": "2026-12-13T22:48:32.342851",
+        "source": "Hacker News"
     }
 ]
