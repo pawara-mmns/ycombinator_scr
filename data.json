@@ -512692,5 +512692,11 @@
         "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
         "timestamp": "2026-12-13T22:48:32.343505",
         "source": "Hacker News"
+    },
+    {
+        "title": "Lap: A Lisp Assembly Program for x86-64",
+        "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+        "timestamp": "2026-12-13T22:48:32.343566",
+        "source": "Hacker News"
     }
 ]
