@@ -512728,5 +512728,11 @@
         "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
         "timestamp": "2026-12-13T22:48:32.605464",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building an agent harness with Tailcat, QUIC and HTTP/3",
+        "url": "https://matthewbrown.io/2026/12/13/http3-over-tailcat",
+        "timestamp": "2026-12-13T22:48:32.605502",
+        "source": "Hacker News"
     }
 ]
