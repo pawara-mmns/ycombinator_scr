@@ -512218,5 +512218,11 @@
         "url": "https://toonk.io/introducing-teraplane-a-programmable-data-plane-in-go/",
         "timestamp": "2026-12-12T17:40:55.702332",
         "source": "Hacker News"
+    },
+    {
+        "title": "Memory safe C and C++, checked at compile time",
+        "url": "https://safe-c-project.github.io/",
+        "timestamp": "2026-12-13T07:04:36.733160",
+        "source": "Hacker News"
     }
 ]
