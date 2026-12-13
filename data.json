@@ -512398,5 +512398,11 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-11/san-francisco-s-ai-fueled-boom-has-renters-facing-surge-pricing-buyouts",
         "timestamp": "2026-12-13T07:04:36.892897",
         "source": "Hacker News"
+    },
+    {
+        "title": "Waiting up to 60s for a human: why our approval API holds a WebSocket open",
+        "url": "https://www.bententechnologies.com/blog-approval-api-websocket.html",
+        "timestamp": "2026-12-13T07:04:36.892920",
+        "source": "Hacker News"
     }
 ]
