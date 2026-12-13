@@ -512284,5 +512284,11 @@
         "url": "https://arxiv.org/abs/2511.16710",
         "timestamp": "2026-12-13T07:04:36.733432",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zinc: An OCaml Bytecode CPU on FPGA",
+        "url": "https://www.tunbury.org/2026/12/02/zinc-fpga/",
+        "timestamp": "2026-12-13T07:04:36.733453",
+        "source": "Hacker News"
     }
 ]
