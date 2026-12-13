@@ -512314,5 +512314,11 @@
         "url": "https://tylerwhughes.com/accordion/",
         "timestamp": "2026-12-13T07:04:36.733535",
         "source": "Hacker News"
+    },
+    {
+        "title": "Critical security update in Home Assistant 2026.12.2",
+        "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+        "timestamp": "2026-12-13T07:04:36.733556",
+        "source": "Hacker News"
     }
 ]
