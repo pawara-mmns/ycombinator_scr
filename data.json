@@ -512326,5 +512326,11 @@
         "url": "https://github.com/jthwho/bmds",
         "timestamp": "2026-12-13T07:04:36.733596",
         "source": "Hacker News"
+    },
+    {
+        "title": "Teaching distributed SQLite to agree on what time it is",
+        "url": "https://philipotoole.com/teaching-distributed-sqlite-to-agree-on-what-time-it-is/",
+        "timestamp": "2026-12-13T07:04:36.733615",
+        "source": "Hacker News"
     }
 ]
