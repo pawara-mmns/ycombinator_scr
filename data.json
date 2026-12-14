@@ -513034,5 +513034,11 @@
         "url": "https://tikbanners.com/",
         "timestamp": "2026-12-14T10:20:46.168104",
         "source": "Hacker News"
+    },
+    {
+        "title": "Buildkite incident: a Postgres query planner horror story",
+        "url": "https://surfingcomplexity.blog/2026/12/13/buildkite-incident-nov-11-2026/",
+        "timestamp": "2026-12-14T10:20:46.168136",
+        "source": "Hacker News"
     }
 ]
