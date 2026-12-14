@@ -512908,5 +512908,11 @@
         "url": "https://lasergrid.app/?from=rd-hn2",
         "timestamp": "2026-12-14T10:20:46.096924",
         "source": "Hacker News"
+    },
+    {
+        "title": "Slatedb, Etcd in Rust",
+        "url": "https://github.com/slatedb/slatedb",
+        "timestamp": "2026-12-14T10:20:46.096956",
+        "source": "Hacker News"
     }
 ]
