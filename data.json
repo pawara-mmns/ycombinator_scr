@@ -512962,5 +512962,11 @@
         "url": "https://github.com/JustDashboard/Just-Dashboard",
         "timestamp": "2026-12-14T10:20:46.097558",
         "source": "Hacker News"
+    },
+    {
+        "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "timestamp": "2026-12-14T10:20:46.097622",
+        "source": "Hacker News"
     }
 ]
