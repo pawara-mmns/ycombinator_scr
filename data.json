@@ -513004,5 +513004,11 @@
         "url": "https://data.ornn.com",
         "timestamp": "2026-12-14T10:20:46.167937",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: QuillPress – 3.7MB Swift macOS WordPress Editor (MIT, No Electron)",
+        "url": "https://github.com/arunpd/quillpress",
+        "timestamp": "2026-12-14T10:20:46.167969",
+        "source": "Hacker News"
     }
 ]
