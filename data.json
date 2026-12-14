@@ -513064,5 +513064,11 @@
         "url": "https://belkadan.com/blog/2026/12/realloc/",
         "timestamp": "2026-12-14T10:20:46.168260",
         "source": "Hacker News"
+    },
+    {
+        "title": "Protecting the Embedded Public Key and License Check from Patching",
+        "url": "https://permitcore.dev/blog/embedded-public-key-license-check-patching",
+        "timestamp": "2026-12-14T10:20:46.168291",
+        "source": "Hacker News"
     }
 ]
