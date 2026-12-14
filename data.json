@@ -513058,5 +513058,11 @@
         "url": "https://meduza.io/en/news/2026/12/14/russia-considers-50-gigabyte-limit-on-foreign-internet-traffic-with-extra-charges-for-exceeding-it-kommersant-reports",
         "timestamp": "2026-12-14T10:20:46.168229",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rust can do better than realloc()",
+        "url": "https://belkadan.com/blog/2026/12/realloc/",
+        "timestamp": "2026-12-14T10:20:46.168260",
+        "source": "Hacker News"
     }
 ]
