@@ -513178,5 +513178,11 @@
         "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
         "timestamp": "2026-12-15T07:49:51.761362",
         "source": "Hacker News"
+    },
+    {
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "timestamp": "2026-12-15T07:49:51.761394",
+        "source": "Hacker News"
     }
 ]
