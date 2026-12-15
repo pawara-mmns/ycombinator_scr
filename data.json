@@ -513250,5 +513250,11 @@
         "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
         "timestamp": "2026-12-15T07:49:51.761859",
         "source": "Hacker News"
+    },
+    {
+        "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+        "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+        "timestamp": "2026-12-15T07:49:51.761890",
+        "source": "Hacker News"
     }
 ]
