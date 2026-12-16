@@ -514090,5 +514090,11 @@
         "url": "https://www.thenextline.app/",
         "timestamp": "2026-12-16T14:40:33.575623",
         "source": "Hacker News"
+    },
+    {
+        "title": "Geographic extraction in 84ms using speculative decoding and custom GPU kernels",
+        "url": "https://www.intrace.ai/resources/article/geographic-extraction-physical-risk-intelligence",
+        "timestamp": "2026-12-16T14:40:33.575639",
+        "source": "Hacker News"
     }
 ]
