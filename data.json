@@ -514012,5 +514012,11 @@
         "url": "https://sapling.ai/news/delta1",
         "timestamp": "2026-12-16T14:40:33.575384",
         "source": "Hacker News"
+    },
+    {
+        "title": "So much crawling goes to waste. We looked at how to make it smarter",
+        "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+        "timestamp": "2026-12-16T14:40:33.575400",
+        "source": "Hacker News"
     }
 ]
