@@ -514150,5 +514150,11 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
         "timestamp": "2026-12-16T22:20:51.015360",
         "source": "Hacker News"
+    },
+    {
+        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+        "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+        "timestamp": "2026-12-16T22:20:51.015397",
+        "source": "Hacker News"
     }
 ]
