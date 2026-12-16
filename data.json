@@ -514426,5 +514426,11 @@
         "url": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
         "timestamp": "2026-12-16T22:20:51.639195",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: DutyBOM – Python Decimal calculator for Section 232 <15% BOM math",
+        "url": "https://github.com/narkco-kang/dutybom-cli",
+        "timestamp": "2026-12-16T22:20:51.639230",
+        "source": "Hacker News"
     }
 ]
