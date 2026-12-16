@@ -514252,5 +514252,11 @@
         "url": "https://github.com/kaicianflone/LoomNano",
         "timestamp": "2026-12-16T22:20:51.016043",
         "source": "Hacker News"
+    },
+    {
+        "title": "How Redis Stays Fast with a Single-Threaded Event Loop",
+        "url": "https://sushantdhiman.dev/blog/redis-decode-2/",
+        "timestamp": "2026-12-16T22:20:51.016074",
+        "source": "Hacker News"
     }
 ]
