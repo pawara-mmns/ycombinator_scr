@@ -514186,5 +514186,11 @@
         "url": "https://dev.meta.ai/models/muse-ember",
         "timestamp": "2026-12-16T22:20:51.015603",
         "source": "Hacker News"
+    },
+    {
+        "title": "Opensky – Open-source alternative to OpenAI Skydive",
+        "url": "https://github.com/saadkamal/opensky",
+        "timestamp": "2026-12-16T22:20:51.015637",
+        "source": "Hacker News"
     }
 ]
