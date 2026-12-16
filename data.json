@@ -514414,5 +514414,11 @@
         "url": "https://frontier.replit.com/sandbox-engine-microvms-part-2/",
         "timestamp": "2026-12-16T22:20:51.639133",
         "source": "Hacker News"
+    },
+    {
+        "title": "From Shared Postgres Outages to <270ms ML Streaming",
+        "url": "https://datanautical.com/case-studies/zero-db-streaming-ml.html",
+        "timestamp": "2026-12-16T22:20:51.639163",
+        "source": "Hacker News"
     }
 ]
