@@ -513562,5 +513562,11 @@
         "url": "https://jo3-l.dev/posts/chonky-sdk/",
         "timestamp": "2026-12-16T03:18:45.773054",
         "source": "Hacker News"
+    },
+    {
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
+        "timestamp": "2026-12-16T03:18:45.773080",
+        "source": "Hacker News"
     }
 ]
