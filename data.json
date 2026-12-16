@@ -514198,5 +514198,11 @@
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
         "timestamp": "2026-12-16T22:20:51.015671",
         "source": "Hacker News"
+    },
+    {
+        "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+        "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
+        "timestamp": "2026-12-16T22:20:51.015705",
+        "source": "Hacker News"
     }
 ]
