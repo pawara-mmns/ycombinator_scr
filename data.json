@@ -513556,5 +513556,11 @@
         "url": "https://news.ycombinator.com/item?id=50905886",
         "timestamp": "2026-12-16T03:18:45.773028",
         "source": "Hacker News"
+    },
+    {
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "timestamp": "2026-12-16T03:18:45.773054",
+        "source": "Hacker News"
     }
 ]
