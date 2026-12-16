@@ -513640,5 +513640,11 @@
         "url": "https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market",
         "timestamp": "2026-12-16T03:18:45.773411",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+        "url": "https://github.com/cleett/amda",
+        "timestamp": "2026-12-16T03:18:45.773437",
+        "source": "Hacker News"
     }
 ]
