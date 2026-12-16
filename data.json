@@ -514156,5 +514156,11 @@
         "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
         "timestamp": "2026-12-16T22:20:51.015397",
         "source": "Hacker News"
+    },
+    {
+        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+        "timestamp": "2026-12-16T22:20:51.015432",
+        "source": "Hacker News"
     }
 ]
