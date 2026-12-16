@@ -514420,5 +514420,11 @@
         "url": "https://datanautical.com/case-studies/zero-db-streaming-ml.html",
         "timestamp": "2026-12-16T22:20:51.639163",
         "source": "Hacker News"
+    },
+    {
+        "title": "CVE-2026-145930: Linux kernel 'Dirty Wrap' Exploit",
+        "url": "https://www.cve.org/CVERecord?id=CVE-2026-145930",
+        "timestamp": "2026-12-16T22:20:51.639195",
+        "source": "Hacker News"
     }
 ]
