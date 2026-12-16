@@ -513850,5 +513850,11 @@
         "url": "https://blog.ui.com/article/introducing-unifi-remote",
         "timestamp": "2026-12-16T14:40:33.463552",
         "source": "Hacker News"
+    },
+    {
+        "title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "url": "https://arxiv.org/abs/2612.23815",
+        "timestamp": "2026-12-16T14:40:33.463572",
+        "source": "Hacker News"
     }
 ]
