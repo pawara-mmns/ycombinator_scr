@@ -513574,5 +513574,11 @@
         "url": "https://news.ycombinator.com/item?id=50908326",
         "timestamp": "2026-12-16T03:18:45.773106",
         "source": "Hacker News"
+    },
+    {
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "timestamp": "2026-12-16T03:18:45.773131",
+        "source": "Hacker News"
     }
 ]
