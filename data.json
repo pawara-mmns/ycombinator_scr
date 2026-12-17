@@ -514480,5 +514480,11 @@
         "url": "https://seclists.org/oss-sec/2026/q4/1214",
         "timestamp": "2026-12-17T02:36:51.791439",
         "source": "Hacker News"
+    },
+    {
+        "title": "Upcoming Critical PHP Security Release",
+        "url": "https://www.php.net/archive/2026.php",
+        "timestamp": "2026-12-17T02:36:51.791471",
+        "source": "Hacker News"
     }
 ]
