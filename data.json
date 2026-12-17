@@ -515542,5 +515542,11 @@
         "url": "https://web.archive.org/web/20250107175345/https://cohost.org/shadsy/post/6042795-welcome-to-snydervil",
         "timestamp": "2026-12-17T23:14:47.040829",
         "source": "Hacker News"
+    },
+    {
+        "title": "Go, 256-Bit ECC, and Post-Quantum Cryptography",
+        "url": "https://go.dev/blog/go-256ecc-pqc",
+        "timestamp": "2026-12-17T23:14:47.040850",
+        "source": "Hacker News"
     }
 ]
