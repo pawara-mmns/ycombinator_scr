@@ -515452,5 +515452,11 @@
         "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
         "timestamp": "2026-12-17T23:14:46.907744",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "timestamp": "2026-12-17T23:14:46.907764",
+        "source": "Hacker News"
     }
 ]
