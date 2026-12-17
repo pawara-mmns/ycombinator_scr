@@ -514774,5 +514774,11 @@
         "url": "https://maincode.com/research/matilda-quokka",
         "timestamp": "2026-12-17T08:51:50.866155",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Anti-slop design skills tested on 1,100 AI-built pages",
+        "url": "https://github.com/dailydotdev/slop-bench",
+        "timestamp": "2026-12-17T08:51:50.866181",
+        "source": "Hacker News"
     }
 ]
