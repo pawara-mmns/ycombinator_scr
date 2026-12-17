@@ -514924,5 +514924,11 @@
         "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
         "timestamp": "2026-12-17T15:28:25.402202",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "timestamp": "2026-12-17T15:28:25.402277",
+        "source": "Hacker News"
     }
 ]
