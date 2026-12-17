@@ -514474,5 +514474,11 @@
         "url": "https://news.ycombinator.com/item?id=50927980",
         "timestamp": "2026-12-17T02:36:51.791375",
         "source": "Hacker News"
+    },
+    {
+        "title": "Linux privilege escalation on every kernel from v4.20",
+        "url": "https://seclists.org/oss-sec/2026/q4/1214",
+        "timestamp": "2026-12-17T02:36:51.791439",
+        "source": "Hacker News"
     }
 ]
