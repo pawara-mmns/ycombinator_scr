@@ -515170,5 +515170,11 @@
         "url": "https://www.anthropic.com/conjectures",
         "timestamp": "2026-12-17T19:53:03.465305",
         "source": "Hacker News"
+    },
+    {
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "timestamp": "2026-12-17T19:53:03.465321",
+        "source": "Hacker News"
     }
 ]
