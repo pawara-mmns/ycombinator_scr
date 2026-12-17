@@ -515530,5 +515530,11 @@
         "url": "https://thefinancialengineer.substack.com/p/the-only-thing-skydive-will-skyrocket",
         "timestamp": "2026-12-17T23:14:47.040789",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pretraining a 326M model on one workstation GPU: 17 hours, 11 kWh",
+        "url": "https://www.tokenwatt.io/blog/pretraining-326m-model-one-workstation-gpu.html",
+        "timestamp": "2026-12-17T23:14:47.040810",
+        "source": "Hacker News"
     }
 ]
