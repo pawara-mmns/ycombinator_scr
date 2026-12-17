@@ -515278,5 +515278,11 @@
         "url": "https://artificialanalysis.ai/models/mistral-5-0-flash",
         "timestamp": "2026-12-17T19:53:03.651106",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: DBOS Rust – Postgres-Native Durable Execution in Rust",
+        "url": "https://github.com/dbos-inc/dbos-transact-rust",
+        "timestamp": "2026-12-17T19:53:03.651124",
+        "source": "Hacker News"
     }
 ]
