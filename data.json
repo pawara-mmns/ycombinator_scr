@@ -515362,5 +515362,11 @@
         "url": "https://spyglass.run",
         "timestamp": "2026-12-17T19:53:03.651311",
         "source": "Hacker News"
+    },
+    {
+        "title": "PD Disaggregation with LMCache",
+        "url": "https://blog.lmcache.ai/en/2026/12/16/pd-disaggregation-with-lmcache/",
+        "timestamp": "2026-12-17T19:53:03.651325",
+        "source": "Hacker News"
     }
 ]
