@@ -515002,5 +515002,11 @@
         "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
         "timestamp": "2026-12-17T15:28:25.729978",
         "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft's Update on Foundry Local and ONNX Runtime Repositories",
+        "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+        "timestamp": "2026-12-17T15:28:25.730011",
+        "source": "Hacker News"
     }
 ]
