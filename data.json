@@ -515650,5 +515650,11 @@
         "url": "https://dotplane.ai/app",
         "timestamp": "2026-12-17T23:14:47.041249",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: StayInTab – Browser-sandboxed dev and ISO 20022 tools in Rust/WASM",
+        "url": "https://stayintab.com/",
+        "timestamp": "2026-12-17T23:14:47.041269",
+        "source": "Hacker News"
     }
 ]
