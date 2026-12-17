@@ -514594,5 +514594,11 @@
         "url": "https://www.emacsconf.org/2026/talks/ancient/",
         "timestamp": "2026-12-17T02:36:51.985551",
         "source": "Hacker News"
+    },
+    {
+        "title": "A TypeScript-native approach to ICU messages",
+        "url": "https://generaltranslation.com/en-US/blog/typescript-native-icu",
+        "timestamp": "2026-12-17T02:36:51.985564",
+        "source": "Hacker News"
     }
 ]
