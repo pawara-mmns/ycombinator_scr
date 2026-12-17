@@ -514648,5 +514648,11 @@
         "url": "https://www.pi.website/blog/pi1",
         "timestamp": "2026-12-17T02:36:51.985674",
         "source": "Hacker News"
+    },
+    {
+        "title": "Code Generator E-R to Hibernate with Idioms",
+        "url": "https://github.com/DanielFlores182/IdiomsSqlGenerator.git",
+        "timestamp": "2026-12-17T02:36:51.985700",
+        "source": "Hacker News"
     }
 ]
