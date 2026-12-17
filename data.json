@@ -515434,5 +515434,11 @@
         "url": "https://chaty2k.com/",
         "timestamp": "2026-12-17T19:53:03.651506",
         "source": "Hacker News"
+    },
+    {
+        "title": "Keycloak authentication bypass/account takeover vulnerability (CVE-2026-127227)",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "timestamp": "2026-12-17T23:14:46.907607",
+        "source": "Hacker News"
     }
 ]
