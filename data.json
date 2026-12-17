@@ -515440,5 +515440,11 @@
         "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
         "timestamp": "2026-12-17T23:14:46.907607",
         "source": "Hacker News"
+    },
+    {
+        "title": "Google Search now forcing login after 30 results",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+        "timestamp": "2026-12-17T23:14:46.907657",
+        "source": "Hacker News"
     }
 ]
