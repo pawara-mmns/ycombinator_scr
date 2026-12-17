@@ -515056,5 +515056,11 @@
         "url": "https://lab.specr.net/hamelin-cats/",
         "timestamp": "2026-12-17T15:28:25.730300",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Sfoltire, Rust context proxy and pgvector memory for local LLMs",
+        "url": "https://github.com/jonidimo/sfoltire",
+        "timestamp": "2026-12-17T15:28:25.730331",
+        "source": "Hacker News"
     }
 ]
