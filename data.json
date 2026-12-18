@@ -516274,5 +516274,11 @@
         "url": "https://www.newyorker.com/magazine/2026/12/21/the-people-who-cant-escape-their-daydreams",
         "timestamp": "2026-12-18T15:19:19.923892",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rattle: Anthropic's Formally Verified Rust",
+        "url": "https://github.com/anthropics/rattle",
+        "timestamp": "2026-12-18T15:19:19.923916",
+        "source": "Hacker News"
     }
 ]
