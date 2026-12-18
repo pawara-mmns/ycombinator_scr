@@ -516448,5 +516448,11 @@
         "url": "https://www.wired.com/story/artex-ai-hacking-tools/",
         "timestamp": "2026-12-18T19:53:56.117468",
         "source": "Hacker News"
+    },
+    {
+        "title": "LLM Inspector – htop for LLM inference",
+        "url": "https://github.com/helasaoudi/llm-inspector",
+        "timestamp": "2026-12-18T19:53:56.117487",
+        "source": "Hacker News"
     }
 ]
