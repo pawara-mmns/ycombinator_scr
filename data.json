@@ -515776,5 +515776,11 @@
         "url": "https://claude.com/resources/articles/auto-model-router",
         "timestamp": "2026-12-18T02:20:44.202706",
         "source": "Hacker News"
+    },
+    {
+        "title": "FlashFix: Hot-swapping a standby node instead of restarting the training job",
+        "url": "https://arxiv.org/abs/2612.24905",
+        "timestamp": "2026-12-18T02:20:44.202722",
+        "source": "Hacker News"
     }
 ]
