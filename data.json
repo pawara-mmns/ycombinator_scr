@@ -516040,5 +516040,11 @@
         "url": "https://medium.com/@firozansar/clean-architecture-and-clean-living-fail-in-the-exact-same-way-61785bf22571",
         "timestamp": "2026-12-18T08:33:27.824519",
         "source": "Hacker News"
+    },
+    {
+        "title": "VMware ESX VM escape (CVSS 9.3): guest admin can run code on host",
+        "url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39937",
+        "timestamp": "2026-12-18T08:33:27.824540",
+        "source": "Hacker News"
     }
 ]
