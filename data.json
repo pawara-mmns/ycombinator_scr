@@ -516190,5 +516190,11 @@
         "url": "https://blue-continuum.com/the-machines-are-gaining-ground",
         "timestamp": "2026-12-18T15:19:19.923601",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Self-hosted antifraud that stops bot farms from abusing free trials",
+        "url": "https://github.com/SignalGate/signalgate",
+        "timestamp": "2026-12-18T15:19:19.923617",
+        "source": "Hacker News"
     }
 ]
