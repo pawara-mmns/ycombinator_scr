@@ -516454,5 +516454,11 @@
         "url": "https://github.com/helasaoudi/llm-inspector",
         "timestamp": "2026-12-18T19:53:56.117487",
         "source": "Hacker News"
+    },
+    {
+        "title": "Humanity's Last Compiler: faster than Clang and mold, compiles Linux kernel",
+        "url": "https://github.com/serjective/hlcc",
+        "timestamp": "2026-12-18T19:53:56.117520",
+        "source": "Hacker News"
     }
 ]
