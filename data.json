@@ -516820,5 +516820,11 @@
         "url": "https://openai.com/index/faster-inference-with-etched/",
         "timestamp": "2026-12-18T23:13:45.637555",
         "source": "Hacker News"
+    },
+    {
+        "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+        "url": "https://arxiv.org/abs/2612.28930",
+        "timestamp": "2026-12-18T23:13:45.637576",
+        "source": "Hacker News"
     }
 ]
