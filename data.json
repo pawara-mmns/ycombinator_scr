@@ -516214,5 +516214,11 @@
         "url": "https://naveenraman.com/writing/trace_act.html",
         "timestamp": "2026-12-18T15:19:19.923667",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Email MCP server for Claude and ChatGPT – works with any IMAP mailbox",
+        "url": "https://github.com/vectorlens/imap-mail-mcp",
+        "timestamp": "2026-12-18T15:19:19.923694",
+        "source": "Hacker News"
     }
 ]
