@@ -515902,5 +515902,11 @@
         "url": "https://www.gr.inc/releases/relic",
         "timestamp": "2026-12-18T08:33:27.596778",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pgvector in Production: What Nobody Tells You",
+        "url": "https://xahidex.com/blog/pgvector-in-production",
+        "timestamp": "2026-12-18T08:33:27.596799",
+        "source": "Hacker News"
     }
 ]
