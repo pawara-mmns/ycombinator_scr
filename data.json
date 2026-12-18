@@ -516502,5 +516502,11 @@
         "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
         "timestamp": "2026-12-18T19:53:56.117664",
         "source": "Hacker News"
+    },
+    {
+        "title": "FlashProve: A research prototype for zero-knowledge proofs of AI inference",
+        "url": "https://github.com/anthropics/FlashProve",
+        "timestamp": "2026-12-18T19:53:56.117684",
+        "source": "Hacker News"
     }
 ]
