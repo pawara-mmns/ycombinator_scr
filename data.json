@@ -515812,5 +515812,11 @@
         "url": "https://cornellpress.cornell.edu/book/9781501790980/anti-tech/",
         "timestamp": "2026-12-18T02:20:44.202803",
         "source": "Hacker News"
+    },
+    {
+        "title": "Exploited PingAM flaw (CVSS 9.5): register as a reserved identity",
+        "url": "https://labs.beazley.security/advisories/BSL-A1270",
+        "timestamp": "2026-12-18T02:20:44.202820",
+        "source": "Hacker News"
     }
 ]
