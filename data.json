@@ -515974,5 +515974,11 @@
         "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
         "timestamp": "2026-12-18T08:33:27.824272",
         "source": "Hacker News"
+    },
+    {
+        "title": "I got a 9.3GB 2-bit model to match a 34GB 4-bit MoE mnodel",
+        "url": "https://github.com/SlashRevet/locarness-public",
+        "timestamp": "2026-12-18T08:33:27.824292",
+        "source": "Hacker News"
     }
 ]
