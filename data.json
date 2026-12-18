@@ -515866,5 +515866,11 @@
         "url": "https://meet.hn",
         "timestamp": "2026-12-18T08:33:27.596372",
         "source": "Hacker News"
+    },
+    {
+        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+        "url": "https://github.com/jonathanmuller/NoModem",
+        "timestamp": "2026-12-18T08:33:27.596414",
+        "source": "Hacker News"
     }
 ]
