@@ -516652,5 +516652,11 @@
         "url": "https://news.ycombinator.com/item?id=50954030",
         "timestamp": "2026-12-18T23:13:45.409083",
         "source": "Hacker News"
+    },
+    {
+        "title": "A network-operations console for a homelab that serves LLMs",
+        "url": "https://github.com/0xSufi/lab-control",
+        "timestamp": "2026-12-18T23:13:45.636959",
+        "source": "Hacker News"
     }
 ]
