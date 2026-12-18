@@ -515704,5 +515704,11 @@
         "url": "https://playcateno.com/",
         "timestamp": "2026-12-18T02:20:44.202483",
         "source": "Hacker News"
+    },
+    {
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "url": "https://github.com/tczajka/slow-sort",
+        "timestamp": "2026-12-18T02:20:44.202500",
+        "source": "Hacker News"
     }
 ]
