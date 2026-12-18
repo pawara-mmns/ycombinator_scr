@@ -516424,5 +516424,11 @@
         "url": "https://battle.training/bots/costy-lodestar",
         "timestamp": "2026-12-18T19:53:56.117381",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Rewind – A deterministic VM finding bugs and replaying execution",
+        "url": "https://rewindvm.dev/",
+        "timestamp": "2026-12-18T19:53:56.117401",
+        "source": "Hacker News"
     }
 ]
