@@ -515830,5 +515830,11 @@
         "url": "https://michaelwest.com.au/chinese-cars-banned-in-the-us-until-at-least-2042-aap/",
         "timestamp": "2026-12-18T02:20:44.202851",
         "source": "Hacker News"
+    },
+    {
+        "title": "Stripping extra dependencies in .NET NativeAOT apps using linker substitutions",
+        "url": "https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/",
+        "timestamp": "2026-12-18T02:20:44.202867",
+        "source": "Hacker News"
     }
 ]
