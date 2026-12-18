@@ -516706,5 +516706,11 @@
         "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
         "timestamp": "2026-12-18T23:13:45.637148",
         "source": "Hacker News"
+    },
+    {
+        "title": "What an analytics server should do to a URL before it stores it",
+        "url": "https://nordtally.com/blog/strip-personal-data-from-urls",
+        "timestamp": "2026-12-18T23:13:45.637174",
+        "source": "Hacker News"
     }
 ]
