@@ -516250,5 +516250,11 @@
         "url": "https://news.ycombinator.com/item?id=50952509",
         "timestamp": "2026-12-18T15:19:19.923804",
         "source": "Hacker News"
+    },
+    {
+        "title": "We wrote our own uffd in Zig to reduce VM pagefault latency by 10x",
+        "url": "https://virtax.dev/blog/its-all-my-faults/",
+        "timestamp": "2026-12-18T15:19:19.923826",
+        "source": "Hacker News"
     }
 ]
