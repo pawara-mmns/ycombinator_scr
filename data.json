@@ -517240,5 +517240,11 @@
         "url": "https://www.eff.org/deeplinks/2026/12/tell-your-ai-we-say-hi",
         "timestamp": "2026-12-19T07:49:16.759746",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Repoweight Context Diff – which files made your repo heavier in tokens",
+        "url": "https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html",
+        "timestamp": "2026-12-19T07:49:16.759762",
+        "source": "Hacker News"
     }
 ]
