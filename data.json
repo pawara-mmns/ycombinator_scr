@@ -517738,5 +517738,11 @@
         "url": "https://github.com/skorotkiewicz/sideband-fm",
         "timestamp": "2026-12-19T20:40:34.576255",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rawatta – 2x faster VGGT 3D reconstruction, training-free, in Rust and CUDA",
+        "url": "https://sezer-muhammed.github.io/rawatta/",
+        "timestamp": "2026-12-19T20:40:34.576288",
+        "source": "Hacker News"
     }
 ]
