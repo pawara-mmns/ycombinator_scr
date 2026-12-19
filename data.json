@@ -518062,5 +518062,11 @@
         "url": "https://lessig.substack.com/p/the-right-to-read-in-the-age-of-ai",
         "timestamp": "2026-12-19T23:30:21.236170",
         "source": "Hacker News"
+    },
+    {
+        "title": "Kubernetes CAPZ flaws (CVSS 9.9) let tenants steal namespaces' Azure credentials",
+        "url": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh",
+        "timestamp": "2026-12-19T23:30:21.236200",
+        "source": "Hacker News"
     }
 ]
