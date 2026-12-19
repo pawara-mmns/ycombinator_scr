@@ -516928,5 +516928,11 @@
         "url": "https://www.youtube.com/watch?v=rHtx4rpOu08",
         "timestamp": "2026-12-19T02:08:55.826223",
         "source": "Hacker News"
+    },
+    {
+        "title": "Mechanical proof for Haskell programs: a companion in Lean",
+        "url": "https://simonjohnthompson.github.io/haskellcraft/lean/",
+        "timestamp": "2026-12-19T02:08:55.826256",
+        "source": "Hacker News"
     }
 ]
