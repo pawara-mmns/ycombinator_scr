@@ -517846,5 +517846,11 @@
         "url": "https://theleakarchive.vercel.app/",
         "timestamp": "2026-12-19T20:40:34.576889",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running 510GB DeepSeek-v4.1-Flash at 11 Tok/S on a 32GB Intel Arc B70",
+        "url": "https://github.com/WaterBongo/b70-soft-mxfp4",
+        "timestamp": "2026-12-19T20:40:34.576922",
+        "source": "Hacker News"
     }
 ]
