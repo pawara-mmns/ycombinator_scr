@@ -517666,5 +517666,11 @@
         "url": "https://mitxela.com/projects/precision_clock_xl",
         "timestamp": "2026-12-19T17:54:46.398226",
         "source": "Hacker News"
+    },
+    {
+        "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+        "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+        "timestamp": "2026-12-19T17:54:46.398242",
+        "source": "Hacker News"
     }
 ]
