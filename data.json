@@ -518032,5 +518032,11 @@
         "url": "https://aiplandiff.com/",
         "timestamp": "2026-12-19T23:30:21.236017",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Rattle now self-hosts natively on Apple Silicon (no Docker/Rosetta)",
+        "url": "https://github.com/punnerud/rattle",
+        "timestamp": "2026-12-19T23:30:21.236048",
+        "source": "Hacker News"
     }
 ]
