@@ -517522,5 +517522,11 @@
         "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
         "timestamp": "2026-12-19T17:54:46.288778",
         "source": "Hacker News"
+    },
+    {
+        "title": "Linear scan register allocation in Datalog",
+        "url": "https://bernsteinbear.com/blog/lsra-datalog/",
+        "timestamp": "2026-12-19T17:54:46.288828",
+        "source": "Hacker News"
     }
 ]
