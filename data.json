@@ -517432,5 +517432,11 @@
         "url": "https://code.dblock.org/2026/12/06/run-the-tests-most-likely-to-fail.html",
         "timestamp": "2026-12-19T13:41:21.005581",
         "source": "Hacker News"
+    },
+    {
+        "title": "Uemacs-rs: a Rust port of Torvalds' MicroEMACS",
+        "url": "https://github.com/uemacs-rs/uemacs-rs",
+        "timestamp": "2026-12-19T13:41:21.005602",
+        "source": "Hacker News"
     }
 ]
