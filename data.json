@@ -517354,5 +517354,11 @@
         "url": "https://www.youtube.com/watch?v=HGqevSJV06Y",
         "timestamp": "2026-12-19T13:41:21.005316",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Run awslabs/codekb locally without an AWS account",
+        "url": "https://github.com/AugustusW/codekb-local-bridge",
+        "timestamp": "2026-12-19T13:41:21.005337",
+        "source": "Hacker News"
     }
 ]
