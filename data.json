@@ -517216,5 +517216,11 @@
         "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
         "timestamp": "2026-12-19T07:49:16.759679",
         "source": "Hacker News"
+    },
+    {
+        "title": "Testing Anthropic's AnTT prover on a real Bitcoin BIP-363 bug (2M 56s on Mac)",
+        "url": "https://github.com/quantumkets385/btc-pq-antt",
+        "timestamp": "2026-12-19T07:49:16.759695",
+        "source": "Hacker News"
     }
 ]
