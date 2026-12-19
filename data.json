@@ -517762,5 +517762,11 @@
         "url": "https://torrentfreak.com/meta-answered-annas-archives-call-for-seeders-rightsholders-say/",
         "timestamp": "2026-12-19T20:40:34.576397",
         "source": "Hacker News"
+    },
+    {
+        "title": "Contrastive Moe Surgery on Qwen4-35B-A3B (16 GiB Q6_K, 393K Ctx on 24GB GPU)",
+        "url": "https://huggingface.co/Luminia-productions/AETHOS-Shogun-20B-Apex-GGUF",
+        "timestamp": "2026-12-19T20:40:34.576428",
+        "source": "Hacker News"
     }
 ]
