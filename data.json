@@ -517600,5 +517600,11 @@
         "url": "https://notedis.com",
         "timestamp": "2026-12-19T17:54:46.398033",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zed fork without AI service, collaboration and telemetry",
+        "url": "https://github.com/dstrml/wu",
+        "timestamp": "2026-12-19T17:54:46.398048",
+        "source": "Hacker News"
     }
 ]
