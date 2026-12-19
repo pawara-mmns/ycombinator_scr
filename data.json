@@ -517462,5 +517462,11 @@
         "url": "https://layle.me/posts/contentbomb/",
         "timestamp": "2026-12-19T13:41:21.005702",
         "source": "Hacker News"
+    },
+    {
+        "title": "Finding communities in a token graph speeds up long-context LLM inference",
+        "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+        "timestamp": "2026-12-19T13:41:21.005723",
+        "source": "Hacker News"
     }
 ]
