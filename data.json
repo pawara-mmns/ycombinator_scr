@@ -517516,5 +517516,11 @@
         "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
         "timestamp": "2026-12-19T17:54:46.288760",
         "source": "Hacker News"
+    },
+    {
+        "title": "Google releases an open-source tool that reduces coding agent token usage",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "timestamp": "2026-12-19T17:54:46.288778",
+        "source": "Hacker News"
     }
 ]
