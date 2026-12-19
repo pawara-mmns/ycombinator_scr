@@ -517054,5 +517054,11 @@
         "url": "https://news.ycombinator.com/item?id=50960937",
         "timestamp": "2026-12-19T07:49:16.514136",
         "source": "Hacker News"
+    },
+    {
+        "title": "Gitlab.com now supports post-quantum SSH keys",
+        "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+        "timestamp": "2026-12-19T07:49:16.514207",
+        "source": "Hacker News"
     }
 ]
