@@ -517570,5 +517570,11 @@
         "url": "https://news.ycombinator.com/item?id=50967809",
         "timestamp": "2026-12-19T17:54:46.397903",
         "source": "Hacker News"
+    },
+    {
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "timestamp": "2026-12-19T17:54:46.397936",
+        "source": "Hacker News"
     }
 ]
