@@ -517072,5 +517072,11 @@
         "url": "https://github.com/leanmcp/papersolver",
         "timestamp": "2026-12-19T07:49:16.514325",
         "source": "Hacker News"
+    },
+    {
+        "title": "Making Firecracker Deterministic",
+        "url": "https://trigger.dev/blog/deterministic-firecracker-vms",
+        "timestamp": "2026-12-19T07:49:16.514390",
+        "source": "Hacker News"
     }
 ]
