@@ -517366,5 +517366,11 @@
         "url": "https://www.renfe.com/es/en/ayuda/notificacion-personas-afectadas",
         "timestamp": "2026-12-19T13:41:21.005356",
         "source": "Hacker News"
+    },
+    {
+        "title": "Smk – Zero-copy streaming VCS in Rust without working trees",
+        "url": "https://github.com/288233197a-sudo/smk",
+        "timestamp": "2026-12-19T13:41:21.005376",
+        "source": "Hacker News"
     }
 ]
