@@ -517510,5 +517510,11 @@
         "url": "https://johnlian.net/posts/wingdex/",
         "timestamp": "2026-12-19T17:54:46.288698",
         "source": "Hacker News"
+    },
+    {
+        "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
+        "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
+        "timestamp": "2026-12-19T17:54:46.288760",
+        "source": "Hacker News"
     }
 ]
