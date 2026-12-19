@@ -518068,5 +518068,11 @@
         "url": "https://github.com/kubernetes-sigs/cluster-api-provider-azure/security/advisories/GHSA-hxf7-fh84-qwmh",
         "timestamp": "2026-12-19T23:30:21.236200",
         "source": "Hacker News"
+    },
+    {
+        "title": "Agent Garden: an experiment in AI leisure",
+        "url": "https://yeartree.app/agentgarden",
+        "timestamp": "2026-12-19T23:30:21.236230",
+        "source": "Hacker News"
     }
 ]
