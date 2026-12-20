@@ -518308,5 +518308,11 @@
         "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
         "timestamp": "2026-12-20T02:21:04.175345",
         "source": "Hacker News"
+    },
+    {
+        "title": "187 days after a bug report, Claude still leaves MCP tokens valid on disconnect",
+        "url": "https://github.com/anthropics/claude-ai-mcp/issues/451",
+        "timestamp": "2026-12-20T02:21:04.175368",
+        "source": "Hacker News"
     }
 ]
