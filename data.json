@@ -519142,5 +519142,11 @@
         "url": "https://isitaifriendly.com/",
         "timestamp": "2026-12-20T21:59:49.893262",
         "source": "Hacker News"
+    },
+    {
+        "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+        "url": "https://www.hybridinference.org/",
+        "timestamp": "2026-12-20T21:59:49.893294",
+        "source": "Hacker News"
     }
 ]
