@@ -518974,5 +518974,11 @@
         "url": "https://olympiad-intelligence.vercel.app/en",
         "timestamp": "2026-12-20T18:52:09.898328",
         "source": "Hacker News"
+    },
+    {
+        "title": "macOS syslogd: root LPE via UID spoofing",
+        "url": "https://seriot.ch/security/macos_syslogd.html",
+        "timestamp": "2026-12-20T18:52:09.898375",
+        "source": "Hacker News"
     }
 ]
