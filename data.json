@@ -519160,5 +519160,11 @@
         "url": "https://fohlen.dev/posts/what-is-context",
         "timestamp": "2026-12-20T21:59:49.893358",
         "source": "Hacker News"
+    },
+    {
+        "title": "I stopped reviewing agent code; a proof and diff is all you need",
+        "url": "https://github.com/mysticriverx/maracas",
+        "timestamp": "2026-12-20T21:59:49.893393",
+        "source": "Hacker News"
     }
 ]
