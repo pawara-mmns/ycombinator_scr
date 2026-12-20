@@ -518356,5 +518356,11 @@
         "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
         "timestamp": "2026-12-20T08:29:56.776310",
         "source": "Hacker News"
+    },
+    {
+        "title": "Replicas halved p99 for my vector search; shards didn't",
+        "url": "https://philipychen.com/writing/replicate-vs-shard/",
+        "timestamp": "2026-12-20T08:29:56.776412",
+        "source": "Hacker News"
     }
 ]
