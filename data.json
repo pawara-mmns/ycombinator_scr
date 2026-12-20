@@ -518488,5 +518488,11 @@
         "url": "https://the-startup.com/posts/16-movies-and-tv-series-every-startup-founder-should-watch",
         "timestamp": "2026-12-20T08:29:56.884632",
         "source": "Hacker News"
+    },
+    {
+        "title": "Hardening OAuth 2.1 for an MCP server on Workers across 11 red-team rounds",
+        "url": "https://enaxia.com/blog/oauth-2-1-routing-mcp-hardening/",
+        "timestamp": "2026-12-20T08:29:56.884650",
+        "source": "Hacker News"
     }
 ]
