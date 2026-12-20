@@ -518806,5 +518806,11 @@
         "url": "https://cinaeva.xyz/",
         "timestamp": "2026-12-20T14:44:13.756735",
         "source": "Hacker News"
+    },
+    {
+        "title": "3FS: High Performance Distributed Filesystem",
+        "url": "https://github.com/deepseek-ai/3fs",
+        "timestamp": "2026-12-20T18:52:09.706748",
+        "source": "Hacker News"
     }
 ]
