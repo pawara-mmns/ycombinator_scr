@@ -518362,5 +518362,11 @@
         "url": "https://philipychen.com/writing/replicate-vs-shard/",
         "timestamp": "2026-12-20T08:29:56.776412",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+        "url": "https://github.com/gianklug/esp-dect",
+        "timestamp": "2026-12-20T08:29:56.776429",
+        "source": "Hacker News"
     }
 ]
