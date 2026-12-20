@@ -518428,5 +518428,11 @@
         "url": "https://smallopolis.com/",
         "timestamp": "2026-12-20T08:29:56.884443",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Priority and source tagging for long-running LLM agents",
+        "url": "https://github.com/Rob-Rogers/priority-source-tagging",
+        "timestamp": "2026-12-20T08:29:56.884462",
+        "source": "Hacker News"
     }
 ]
