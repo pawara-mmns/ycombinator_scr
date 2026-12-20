@@ -519178,5 +519178,11 @@
         "url": "https://s1artie.github.io/barry/",
         "timestamp": "2026-12-20T21:59:49.893456",
         "source": "Hacker News"
+    },
+    {
+        "title": "Reverse engineering Gmail's undocumented iOS deep-link scheme",
+        "url": "https://alexhaslam.dev/posts/ios_deep_links/",
+        "timestamp": "2026-12-20T21:59:49.893488",
+        "source": "Hacker News"
     }
 ]
