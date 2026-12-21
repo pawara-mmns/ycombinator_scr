@@ -519352,5 +519352,11 @@
         "url": "https://news.ycombinator.com/item?id=50983673",
         "timestamp": "2026-12-21T00:57:19.297543",
         "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+        "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+        "timestamp": "2026-12-21T00:57:19.297560",
+        "source": "Hacker News"
     }
 ]
