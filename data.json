@@ -519568,5 +519568,11 @@
         "url": "https://chat-motion.com/",
         "timestamp": "2026-12-21T06:44:55.679677",
         "source": "Hacker News"
+    },
+    {
+        "title": "StarRocks 4.2.0 Deep Dive: What Shipped and What to Check Before You Upgrade",
+        "url": "https://www.deep.bi/blog/starrocks-4-2-0-deep-dive",
+        "timestamp": "2026-12-21T06:44:55.679718",
+        "source": "Hacker News"
     }
 ]
