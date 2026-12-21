@@ -519448,5 +519448,11 @@
         "url": "https://www.gamesthatwerent.com/2024/10/megarace/",
         "timestamp": "2026-12-21T00:57:19.297831",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rewriting Dafny in Pure Rust for 12x Faster Verification",
+        "url": "https://contra.io/blog/bayleaf-pure-rust-dafny/",
+        "timestamp": "2026-12-21T00:57:19.297849",
+        "source": "Hacker News"
     }
 ]
