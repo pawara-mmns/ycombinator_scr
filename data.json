@@ -519508,5 +519508,11 @@
         "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
         "timestamp": "2026-12-21T06:44:55.474480",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unexpected goal drift during use of an internal model",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "timestamp": "2026-12-21T06:44:55.474502",
+        "source": "Hacker News"
     }
 ]
