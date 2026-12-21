@@ -519958,5 +519958,11 @@
         "url": "https://github.com/cognocient-ai/ai-bill-to-focus",
         "timestamp": "2026-12-21T16:17:10.142156",
         "source": "Hacker News"
+    },
+    {
+        "title": "From RCS Path Traversal to Zero-Click RCE in Google Messages",
+        "url": "https://towerofhanoi.it/writeups/google-messages-rcs-rce/",
+        "timestamp": "2026-12-21T16:17:10.142172",
+        "source": "Hacker News"
     }
 ]
