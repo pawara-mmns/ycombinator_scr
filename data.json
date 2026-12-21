@@ -520036,5 +520036,11 @@
         "url": "https://www.jonat.li/writing/share-your-traces",
         "timestamp": "2026-12-21T23:10:05.637327",
         "source": "Hacker News"
+    },
+    {
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "timestamp": "2026-12-21T23:10:05.637346",
+        "source": "Hacker News"
     }
 ]
