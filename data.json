@@ -519964,5 +519964,11 @@
         "url": "https://towerofhanoi.it/writeups/google-messages-rcs-rce/",
         "timestamp": "2026-12-21T16:17:10.142172",
         "source": "Hacker News"
+    },
+    {
+        "title": "LispM: An AI agent harness built on GNU Emacs and the ideas of the Lisp Machine",
+        "url": "https://lispm.ai/agent/",
+        "timestamp": "2026-12-21T16:17:10.142185",
+        "source": "Hacker News"
     }
 ]
