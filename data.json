@@ -519934,5 +519934,11 @@
         "url": "https://www.africanistperspective.com/p/the-case-for-an-unapologetic-focus",
         "timestamp": "2026-12-21T16:17:10.142101",
         "source": "Hacker News"
+    },
+    {
+        "title": "Distributed reentrant locks in Node.js: fixed TTL, watchdog, multi-key, metrics",
+        "url": "https://github.com/dgolovin-dev/drlock/blob/main/docs/article-part-2.md",
+        "timestamp": "2026-12-21T16:17:10.142115",
+        "source": "Hacker News"
     }
 ]
