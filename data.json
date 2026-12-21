@@ -519718,5 +519718,11 @@
         "url": "https://github.com/NVIDIA/NOCA",
         "timestamp": "2026-12-21T06:44:55.680237",
         "source": "Hacker News"
+    },
+    {
+        "title": "Patching the Linux kernel for 99% faster build cache initialization",
+        "url": "https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization",
+        "timestamp": "2026-12-21T06:44:55.680257",
+        "source": "Hacker News"
     }
 ]
