@@ -520468,5 +520468,11 @@
         "url": "https://top10ai-production.up.railway.app",
         "timestamp": "2026-12-22T03:52:42.107517",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Sqlx-Admin – Admin UI for Rust/Axum/Actix Apps, No ORM or Node.js",
+        "url": "https://github.com/dzmitrys-dev/sqlx-admin",
+        "timestamp": "2026-12-22T03:52:42.107537",
+        "source": "Hacker News"
     }
 ]
