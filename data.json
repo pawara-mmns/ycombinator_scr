@@ -520510,5 +520510,11 @@
         "url": "https://ajaychavda.com/blog/the-growth-tax-payroll-tax-in-australia",
         "timestamp": "2026-12-22T03:52:42.107673",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust",
+        "url": "https://github.com/yzsind/wodenbase",
+        "timestamp": "2026-12-22T03:52:42.107692",
+        "source": "Hacker News"
     }
 ]
