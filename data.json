@@ -520840,5 +520840,11 @@
         "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
         "timestamp": "2026-12-22T17:46:22.224527",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+        "url": "https://lwn.net/Articles/1115634/",
+        "timestamp": "2026-12-22T17:46:22.224595",
+        "source": "Hacker News"
     }
 ]
