@@ -520360,5 +520360,11 @@
         "url": "https://mesmer.tools/free-tools/tts-generator",
         "timestamp": "2026-12-22T03:52:41.977848",
         "source": "Hacker News"
+    },
+    {
+        "title": "slean: A faster, drop-in Lean 4 toolchain that just works",
+        "url": "https://github.com/vjeux/slean",
+        "timestamp": "2026-12-22T03:52:41.977891",
+        "source": "Hacker News"
     }
 ]
