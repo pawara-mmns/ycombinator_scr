@@ -520540,5 +520540,11 @@
         "url": "https://wicg.github.io/webcrypto-modern-algos/",
         "timestamp": "2026-12-22T03:52:42.107793",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude Code now has an env var to disable subagent progress summaries",
+        "url": "https://github.com/anthropics/claude-code/issues/86879",
+        "timestamp": "2026-12-22T03:52:42.107813",
+        "source": "Hacker News"
     }
 ]
