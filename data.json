@@ -521038,5 +521038,11 @@
         "url": "https://news.uga.edu/glowing-deer/",
         "timestamp": "2026-12-22T17:46:22.416637",
         "source": "Hacker News"
+    },
+    {
+        "title": "Lean 4 in JupyterLab",
+        "url": "https://github.com/RichardKelley/lean-notebook",
+        "timestamp": "2026-12-22T17:46:22.416670",
+        "source": "Hacker News"
     }
 ]
