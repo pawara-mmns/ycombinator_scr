@@ -520378,5 +520378,11 @@
         "url": "https://news.ycombinator.com/item?id=51000903",
         "timestamp": "2026-12-22T03:52:41.978183",
         "source": "Hacker News"
+    },
+    {
+        "title": "How it works: time-based garbage collection triggering",
+        "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+        "timestamp": "2026-12-22T03:52:41.978225",
+        "source": "Hacker News"
     }
 ]
