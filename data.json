@@ -520972,5 +520972,11 @@
         "url": "https://news.ycombinator.com/item?id=51010164",
         "timestamp": "2026-12-22T17:46:22.416256",
         "source": "Hacker News"
+    },
+    {
+        "title": "A kernel-valid Lean proof can still prove the wrong theorem",
+        "url": "https://github.com/pae-labs/Refuto",
+        "timestamp": "2026-12-22T17:46:22.416289",
+        "source": "Hacker News"
     }
 ]
