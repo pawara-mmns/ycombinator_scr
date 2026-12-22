@@ -521002,5 +521002,11 @@
         "url": "https://github.com/mr-karan/paraph",
         "timestamp": "2026-12-22T17:46:22.416438",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: TinyARM – Lightweight ARM64 emulator in Zig, boots Linux in the browser",
+        "url": "https://trylle.com/xlab/tinyarm",
+        "timestamp": "2026-12-22T17:46:22.416470",
+        "source": "Hacker News"
     }
 ]
