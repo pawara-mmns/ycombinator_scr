@@ -521488,5 +521488,11 @@
         "url": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229",
         "timestamp": "2026-12-23T02:54:49.072154",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: RLS-check – Test Supabase RLS migrations in 1.3s and verify the SQL fix",
+        "url": "https://www.gaussianlabs.dev/rls-check",
+        "timestamp": "2026-12-23T02:54:49.072190",
+        "source": "Hacker News"
     }
 ]
