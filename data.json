@@ -522478,5 +522478,11 @@
         "url": "https://archive.org/details/episode_937",
         "timestamp": "2026-12-23T21:41:54.251899",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why we ditched the JS sandbox for Code Mode (and cut agent costs 27%)",
+        "url": "https://www.omnara.com/blog/building-a-better-code-mode",
+        "timestamp": "2026-12-23T21:41:54.251916",
+        "source": "Hacker News"
     }
 ]
