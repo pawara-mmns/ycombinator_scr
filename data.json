@@ -522118,5 +522118,11 @@
         "url": "https://polycracker.dev/blog/sql-agent-benchmark-audit-and-50-turn-ab/",
         "timestamp": "2026-12-23T16:46:17.569128",
         "source": "Hacker News"
+    },
+    {
+        "title": "Beating optimized CUDA by 18% with ordinary Rust",
+        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "timestamp": "2026-12-23T16:46:17.569158",
+        "source": "Hacker News"
     }
 ]
