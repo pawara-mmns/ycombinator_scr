@@ -521614,5 +521614,11 @@
         "url": "https://goliath32.com/blog/piet.html",
         "timestamp": "2026-12-23T02:54:49.072888",
         "source": "Hacker News"
+    },
+    {
+        "title": "60% of SSH servers support post-quantum encryption, but not host keys",
+        "url": "https://ipinfo.io/blog/post-quantum-ssh-adoption-2026",
+        "timestamp": "2026-12-23T02:54:49.072919",
+        "source": "Hacker News"
     }
 ]
