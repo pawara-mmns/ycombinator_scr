@@ -521392,5 +521392,11 @@
         "url": "https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/",
         "timestamp": "2026-12-22T22:36:50.487642",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+        "url": "https://news.ycombinator.com/item?id=51016411",
+        "timestamp": "2026-12-23T02:54:49.005328",
+        "source": "Hacker News"
     }
 ]
