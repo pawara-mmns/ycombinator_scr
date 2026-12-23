@@ -521446,5 +521446,11 @@
         "url": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
         "timestamp": "2026-12-23T02:54:49.005813",
         "source": "Hacker News"
+    },
+    {
+        "title": "We have Antithesis at home: testing a Raft implementation in Haskell",
+        "url": "https://laurentrdc.xyz/posts/antithesis-at-home.html",
+        "timestamp": "2026-12-23T02:54:49.005844",
+        "source": "Hacker News"
     }
 ]
