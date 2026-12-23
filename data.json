@@ -521866,5 +521866,11 @@
         "url": "https://nanoclaw.dev/",
         "timestamp": "2026-12-23T09:20:03.872995",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pg_parallel_bulkload: Parallel bulk loader for PostgreSQL 18",
+        "url": "https://www.postgresql.org/about/news/pg_parallel_bulkload-parallel-bulk-loader-for-postgresql-18-3500/",
+        "timestamp": "2026-12-23T09:20:03.873016",
+        "source": "Hacker News"
     }
 ]
