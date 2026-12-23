@@ -521572,5 +521572,11 @@
         "url": "https://www.youtube.com/watch?v=Lr_MrKp3pXk",
         "timestamp": "2026-12-23T02:54:49.072614",
         "source": "Hacker News"
+    },
+    {
+        "title": "Grafana 9.2: Possible to execute code on the server as a Viewer",
+        "url": "https://hol.org/blog/grafana-142621-sql-expressions-rce",
+        "timestamp": "2026-12-23T02:54:49.072660",
+        "source": "Hacker News"
     }
 ]
