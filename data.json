@@ -522112,5 +522112,11 @@
         "url": "https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times",
         "timestamp": "2026-12-23T16:46:17.569063",
         "source": "Hacker News"
+    },
+    {
+        "title": "Auditing the SQL benchmark before trusting a 52% cost drop",
+        "url": "https://polycracker.dev/blog/sql-agent-benchmark-audit-and-50-turn-ab/",
+        "timestamp": "2026-12-23T16:46:17.569128",
+        "source": "Hacker News"
     }
 ]
