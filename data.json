@@ -521710,5 +521710,11 @@
         "url": "https://random.earth/",
         "timestamp": "2026-12-23T09:20:03.465184",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell",
+        "url": "https://github.com/otthe/elda",
+        "timestamp": "2026-12-23T09:20:03.465200",
+        "source": "Hacker News"
     }
 ]
