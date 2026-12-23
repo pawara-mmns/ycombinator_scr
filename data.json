@@ -521800,5 +521800,11 @@
         "url": "https://gantrydsl.augmented-engineering.de/",
         "timestamp": "2026-12-23T09:20:03.872808",
         "source": "Hacker News"
+    },
+    {
+        "title": "Novel greedy semaphores speed up computations of Linux kernel",
+        "url": "https://github.com/dimazaitsev/SNCtools/tree/main/GreedySVSinLinuxKernel",
+        "timestamp": "2026-12-23T09:20:03.872823",
+        "source": "Hacker News"
     }
 ]
