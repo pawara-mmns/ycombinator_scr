@@ -521608,5 +521608,11 @@
         "url": "https://news.ycombinator.com/item?id=51017363",
         "timestamp": "2026-12-23T02:54:49.072856",
         "source": "Hacker News"
+    },
+    {
+        "title": "Executable PNGs for bare-metal Piet programs",
+        "url": "https://goliath32.com/blog/piet.html",
+        "timestamp": "2026-12-23T02:54:49.072888",
+        "source": "Hacker News"
     }
 ]
