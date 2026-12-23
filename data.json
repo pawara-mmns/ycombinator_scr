@@ -521530,5 +521530,11 @@
         "url": "https://www.wsj.com/tech/ai/data-center-developers-scorned-in-the-u-s-see-a-welcome-mat-in-canada-ea4c43d3",
         "timestamp": "2026-12-23T02:54:49.072387",
         "source": "Hacker News"
+    },
+    {
+        "title": "Beating Claude Opus 5.5/5.6 on structured SQL with a $0 rank-16 LoRA (64/64)",
+        "url": "https://twitter.com/lifeofjer/status/2135562046825738663",
+        "timestamp": "2026-12-23T02:54:49.072418",
+        "source": "Hacker News"
     }
 ]
