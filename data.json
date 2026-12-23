@@ -522154,5 +522154,11 @@
         "url": "https://yle.fi/a/74-20263675",
         "timestamp": "2026-12-23T16:46:17.569349",
         "source": "Hacker News"
+    },
+    {
+        "title": "We optimized our graph search performance by 835x",
+        "url": "https://octri.dev/blog/how-we-optimized-our-graph-search-performance-by-835x",
+        "timestamp": "2026-12-23T16:46:17.569383",
+        "source": "Hacker News"
     }
 ]
