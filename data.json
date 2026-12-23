@@ -522268,5 +522268,11 @@
         "url": "https://news.ycombinator.com/item?id=51028704",
         "timestamp": "2026-12-23T21:41:54.145927",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+        "url": "https://github.com/manurueda/dardo",
+        "timestamp": "2026-12-23T21:41:54.145943",
+        "source": "Hacker News"
     }
 ]
