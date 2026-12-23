@@ -521626,5 +521626,11 @@
         "url": "https://www.eurekalert.org/news-releases/1156413",
         "timestamp": "2026-12-23T02:54:49.072951",
         "source": "Hacker News"
+    },
+    {
+        "title": "Babashka.SQLite – Babashka FFI bindings for SQLite 3",
+        "url": "https://github.com/babashka/babashka.sqlite",
+        "timestamp": "2026-12-23T02:54:49.072983",
+        "source": "Hacker News"
     }
 ]
