@@ -522142,5 +522142,11 @@
         "url": "https://wavespace.mondobe.com/",
         "timestamp": "2026-12-23T16:46:17.569253",
         "source": "Hacker News"
+    },
+    {
+        "title": "Do you hate LLM crawlers? Here's how to block them using traefik",
+        "url": "https://yeldirium.de/2026/09/20/traefik-block-llm-crawlers/index.html",
+        "timestamp": "2026-12-23T16:46:17.569313",
+        "source": "Hacker News"
     }
 ]
