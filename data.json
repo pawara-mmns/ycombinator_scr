@@ -521908,5 +521908,11 @@
         "url": "https://www.zyphra.com/our-work/zonos3-small",
         "timestamp": "2026-12-23T09:20:03.873117",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "timestamp": "2026-12-23T16:46:17.413876",
+        "source": "Hacker News"
     }
 ]
