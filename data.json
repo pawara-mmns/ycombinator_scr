@@ -522160,5 +522160,11 @@
         "url": "https://octri.dev/blog/how-we-optimized-our-graph-search-performance-by-835x",
         "timestamp": "2026-12-23T16:46:17.569383",
         "source": "Hacker News"
+    },
+    {
+        "title": "3,228 TLS and QUIC packet captures with session keys",
+        "url": "https://shorenet.co.uk/blog/tls-quic-packet-captures-with-session-keys/",
+        "timestamp": "2026-12-23T16:46:17.569420",
+        "source": "Hacker News"
     }
 ]
