@@ -521632,5 +521632,11 @@
         "url": "https://github.com/babashka/babashka.sqlite",
         "timestamp": "2026-12-23T02:54:49.072983",
         "source": "Hacker News"
+    },
+    {
+        "title": "Parallelizing Test-Time Training Layers with Deep Memories",
+        "url": "https://arxiv.org/abs/2610.38255",
+        "timestamp": "2026-12-23T02:54:49.073015",
+        "source": "Hacker News"
     }
 ]
