@@ -522328,5 +522328,11 @@
         "url": "https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly",
         "timestamp": "2026-12-23T21:41:54.251472",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia App rewrites 5MB file 30k times after a single screenshot",
+        "url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+        "timestamp": "2026-12-23T21:41:54.251489",
+        "source": "Hacker News"
     }
 ]
