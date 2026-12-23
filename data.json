@@ -521764,5 +521764,11 @@
         "url": "https://nisemono-ai.pages.dev/en/",
         "timestamp": "2026-12-23T09:20:03.872691",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: VPI-Dark – Zero-disk POSIX mlock() burn-after-read secret CLI",
+        "url": "https://github.com/LiamC-VPI/vpi-dark-cli/blob/main/README.md",
+        "timestamp": "2026-12-23T09:20:03.872708",
+        "source": "Hacker News"
     }
 ]
