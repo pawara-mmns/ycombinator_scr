@@ -521878,5 +521878,11 @@
         "url": "https://portoperatingsystem.com/",
         "timestamp": "2026-12-23T09:20:03.873034",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays",
+        "url": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
+        "timestamp": "2026-12-23T09:20:03.873050",
+        "source": "Hacker News"
     }
 ]
