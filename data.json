@@ -521848,5 +521848,11 @@
         "url": "https://www.fineprintart.com/the-mechanations-of-john-peralta/",
         "timestamp": "2026-12-23T09:20:03.872934",
         "source": "Hacker News"
+    },
+    {
+        "title": "Pure-integer NNs (no float32, no autodiff): Rule 110 LM to 193B fluid solver",
+        "url": "https://github.com/Enrique-ZA/pure-integer-neural-networks",
+        "timestamp": "2026-12-23T09:20:03.872950",
+        "source": "Hacker News"
     }
 ]
