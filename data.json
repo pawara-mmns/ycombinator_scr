@@ -523084,5 +523084,11 @@
         "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
         "timestamp": "2026-12-24T15:28:26.693386",
         "source": "Hacker News"
+    },
+    {
+        "title": "4.7x faster 30B LoRA fine-tuning discovered by AI agents",
+        "url": "https://huggingface.co/spaces/stephenchungmh/halo-opt-meta",
+        "timestamp": "2026-12-24T15:28:26.693412",
+        "source": "Hacker News"
     }
 ]
