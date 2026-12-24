@@ -522520,5 +522520,11 @@
         "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
         "timestamp": "2026-12-24T01:54:34.072642",
         "source": "Hacker News"
+    },
+    {
+        "title": "Deterministic GPU training and inference with integers instead of floats",
+        "url": "https://github.com/dj-haley/nocklayer",
+        "timestamp": "2026-12-24T01:54:34.072662",
+        "source": "Hacker News"
     }
 ]
