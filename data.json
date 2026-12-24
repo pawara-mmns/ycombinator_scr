@@ -523114,5 +523114,11 @@
         "url": "https://www.percona.com/blog/popular-scripting-languages-with-mysql/",
         "timestamp": "2026-12-24T15:28:26.693514",
         "source": "Hacker News"
+    },
+    {
+        "title": "Anthropic: Notes on a design for a Bitcoin cryptography upgrade",
+        "url": "https://github.com/anthropics/crypto-notes/tree/main/notes/000011-bitcoin-upgrade",
+        "timestamp": "2026-12-24T15:28:26.693539",
+        "source": "Hacker News"
     }
 ]
