@@ -522496,5 +522496,11 @@
         "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
         "timestamp": "2026-12-24T01:54:34.072275",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+        "timestamp": "2026-12-24T01:54:34.072300",
+        "source": "Hacker News"
     }
 ]
