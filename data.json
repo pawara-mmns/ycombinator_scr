@@ -523060,5 +523060,11 @@
         "url": "https://www.cloaked.com/models/cypher-pii",
         "timestamp": "2026-12-24T15:28:26.693270",
         "source": "Hacker News"
+    },
+    {
+        "title": "Replaying recorded LLM calls to make tests cheap",
+        "url": "https://codecut.ai/test-llm-app-vcrpy/",
+        "timestamp": "2026-12-24T15:28:26.693296",
+        "source": "Hacker News"
     }
 ]
