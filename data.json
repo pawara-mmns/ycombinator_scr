@@ -523186,5 +523186,11 @@
         "url": "https://sebastianraschka.com/blog/2026/three-great-local-llms-nemotron-cascade-qwen4-muse-glimmer.html",
         "timestamp": "2026-12-24T15:28:26.693850",
         "source": "Hacker News"
+    },
+    {
+        "title": "Oximesh: Multiprotocol LoRA Mesh – Meshtastic, Meshcore and ADS-B",
+        "url": "https://github.com/derpyspike/oximesh",
+        "timestamp": "2026-12-24T15:28:26.693875",
+        "source": "Hacker News"
     }
 ]
