@@ -523258,5 +523258,11 @@
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
         "timestamp": "2026-12-24T20:47:30.050667",
         "source": "Hacker News"
+    },
+    {
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "timestamp": "2026-12-24T20:47:30.050683",
+        "source": "Hacker News"
     }
 ]
