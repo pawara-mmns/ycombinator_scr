@@ -522580,5 +522580,11 @@
         "url": "https://news.ycombinator.com/item?id=51031812",
         "timestamp": "2026-12-24T01:54:34.127792",
         "source": "Hacker News"
+    },
+    {
+        "title": "If the Goal Is Resiliency, Defensive Programming Is Your Enemy",
+        "url": "https://jola.dev/posts/defensive-programming-resilience",
+        "timestamp": "2026-12-24T01:54:34.127816",
+        "source": "Hacker News"
     }
 ]
