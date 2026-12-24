@@ -523486,5 +523486,11 @@
         "url": "https://github.com/alixanderthegreat/goin",
         "timestamp": "2026-12-24T20:47:30.182935",
         "source": "Hacker News"
+    },
+    {
+        "title": "I ran my secret scanner on 15 AI repos: 347 findings, none real, so I fixed it",
+        "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
+        "timestamp": "2026-12-24T20:47:30.182951",
+        "source": "Hacker News"
     }
 ]
