@@ -522832,5 +522832,11 @@
         "url": "https://mafrance.app/en",
         "timestamp": "2026-12-24T07:59:38.075908",
         "source": "Hacker News"
+    },
+    {
+        "title": "I ported Baldur's Gate II to the web, with 4K and FSR",
+        "url": "https://github.com/lipstick-turtleback/gemrb-js",
+        "timestamp": "2026-12-24T07:59:38.075930",
+        "source": "Hacker News"
     }
 ]
