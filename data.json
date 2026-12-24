@@ -523024,5 +523024,11 @@
         "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
         "timestamp": "2026-12-24T15:28:26.511577",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: BUSE – Block Devices in Userspace",
+        "url": "https://github.com/guilt/buse",
+        "timestamp": "2026-12-24T15:28:26.511630",
+        "source": "Hacker News"
     }
 ]
