@@ -523402,5 +523402,11 @@
         "url": "https://lasmanos.app/",
         "timestamp": "2026-12-24T20:47:30.182678",
         "source": "Hacker News"
+    },
+    {
+        "title": "PGlite at 50M Weekly Downloads",
+        "url": "https://www.npmjs.com/package/@electric-sql/pglite",
+        "timestamp": "2026-12-24T20:47:30.182695",
+        "source": "Hacker News"
     }
 ]
