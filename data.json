@@ -522922,5 +522922,11 @@
         "url": "https://flashuniq.com",
         "timestamp": "2026-12-24T07:59:38.076268",
         "source": "Hacker News"
+    },
+    {
+        "title": "WebTransport, a successor to WebSockets, is now supported in all major browsers",
+        "url": "https://caniuse.com/webtransport",
+        "timestamp": "2026-12-24T07:59:38.076290",
+        "source": "Hacker News"
     }
 ]
