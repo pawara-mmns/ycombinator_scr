@@ -523054,5 +523054,11 @@
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "timestamp": "2026-12-24T15:28:26.693241",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cloaked Sans PII: The font spots names, emails, phone numbers and SSN",
+        "url": "https://www.cloaked.com/models/cypher-pii",
+        "timestamp": "2026-12-24T15:28:26.693270",
+        "source": "Hacker News"
     }
 ]
