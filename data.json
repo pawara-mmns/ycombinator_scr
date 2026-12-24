@@ -522586,5 +522586,11 @@
         "url": "https://jola.dev/posts/defensive-programming-resilience",
         "timestamp": "2026-12-24T01:54:34.127816",
         "source": "Hacker News"
+    },
+    {
+        "title": "Wails v3.2.0: FluidUl, a GPU-Drawn Ul Toolkit for Go",
+        "url": "https://wails.io/blog/wails-v3-2-released/",
+        "timestamp": "2026-12-24T01:54:34.127837",
+        "source": "Hacker News"
     }
 ]
