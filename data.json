@@ -522598,5 +522598,11 @@
         "url": "https://www.calculosfacil.com/",
         "timestamp": "2026-12-24T01:54:34.127858",
         "source": "Hacker News"
+    },
+    {
+        "title": "Cap-diff – Local, zero-exec AST capability diff for NPM updates",
+        "url": "https://github.com/hama-o/cap-diff",
+        "timestamp": "2026-12-24T01:54:34.127878",
+        "source": "Hacker News"
     }
 ]
