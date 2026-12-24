@@ -523144,5 +523144,11 @@
         "url": "https://probablymarcus.com/blocks/2026/12/24/agentic-scientific-computing-from-any-device.html",
         "timestamp": "2026-12-24T15:28:26.693668",
         "source": "Hacker News"
+    },
+    {
+        "title": "HF Transformers: generate() executes local code despite trust_remote_code=False",
+        "url": "https://github.com/advisories/GHSA-pwvw-fmr7-3q26",
+        "timestamp": "2026-12-24T15:28:26.693695",
+        "source": "Hacker News"
     }
 ]
