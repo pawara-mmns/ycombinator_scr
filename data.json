@@ -523480,5 +523480,11 @@
         "url": "https://www.economist.com/international/2026/08/11/taking-taiwans-democracy-hostage",
         "timestamp": "2026-12-24T20:47:30.182918",
         "source": "Hacker News"
+    },
+    {
+        "title": "Goin – a 35B model on two 16 GB GPUs, in one Go 13.4 MB binary",
+        "url": "https://github.com/alixanderthegreat/goin",
+        "timestamp": "2026-12-24T20:47:30.182935",
+        "source": "Hacker News"
     }
 ]
