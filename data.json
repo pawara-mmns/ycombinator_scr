@@ -522766,5 +522766,11 @@
         "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
         "timestamp": "2026-12-24T07:59:37.913213",
         "source": "Hacker News"
+    },
+    {
+        "title": "Unflattening a singleton array to one with (2^63-1)^2 elements",
+        "url": "https://futhark-lang.org/blog/2026-12-22-unflatten-and-overflow.html",
+        "timestamp": "2026-12-24T07:59:37.913316",
+        "source": "Hacker News"
     }
 ]
