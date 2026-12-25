@@ -524158,5 +524158,11 @@
         "url": "https://david.vornholt.online/posts/review-fix-versus-greptile",
         "timestamp": "2026-12-25T14:57:28.148043",
         "source": "Hacker News"
+    },
+    {
+        "title": "Entropy Service – Generating and analysing random streams in Go",
+        "url": "https://github.com/fantuz/entropy-service",
+        "timestamp": "2026-12-25T14:57:28.148063",
+        "source": "Hacker News"
     }
 ]
