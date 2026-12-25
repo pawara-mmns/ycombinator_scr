@@ -524086,5 +524086,11 @@
         "url": "https://www.nature.com/",
         "timestamp": "2026-12-25T14:57:28.147799",
         "source": "Hacker News"
+    },
+    {
+        "title": "Delayed Replicas and PITR in PostgreSQL",
+        "url": "https://www.percona.com/blog/delayed-replicas-and-pitr-in-postgresql/",
+        "timestamp": "2026-12-25T14:57:28.147819",
+        "source": "Hacker News"
     }
 ]
