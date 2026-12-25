@@ -523492,5 +523492,11 @@
         "url": "https://github.com/ShatteredSovereign/sovereign-repo-guardrails/blob/main/docs/benchmarks/2026-12-21-repo-scan/report.md",
         "timestamp": "2026-12-24T20:47:30.182951",
         "source": "Hacker News"
+    },
+    {
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "timestamp": "2026-12-25T00:57:25.203581",
+        "source": "Hacker News"
     }
 ]
