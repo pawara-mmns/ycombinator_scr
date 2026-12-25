@@ -523930,5 +523930,11 @@
         "url": "https://github.com/landstats-us/st-helena-digitizer",
         "timestamp": "2026-12-25T07:19:51.474554",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Neutrino-2 on Pascal GPUs with CUDA",
+        "url": "https://github.com/sameer-manek/neutrino2-pascal-cuda",
+        "timestamp": "2026-12-25T07:19:51.474571",
+        "source": "Hacker News"
     }
 ]
