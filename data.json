@@ -524224,5 +524224,11 @@
         "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
         "timestamp": "2026-12-25T20:22:50.272576",
         "source": "Hacker News"
+    },
+    {
+        "title": "Is Your API Latin or Mandarin?",
+        "url": "https://truelathe.com/blog/is-your-API-Latin-or-Mandarin",
+        "timestamp": "2026-12-25T20:22:50.272599",
+        "source": "Hacker News"
     }
 ]
