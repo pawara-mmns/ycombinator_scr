@@ -523498,5 +523498,11 @@
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "timestamp": "2026-12-25T00:57:25.203581",
         "source": "Hacker News"
+    },
+    {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "timestamp": "2026-12-25T00:57:25.203605",
+        "source": "Hacker News"
     }
 ]
