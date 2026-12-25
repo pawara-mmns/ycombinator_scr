@@ -524218,5 +524218,11 @@
         "url": "https://docs.inference.coop/",
         "timestamp": "2026-12-25T20:22:50.272528",
         "source": "Hacker News"
+    },
+    {
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "timestamp": "2026-12-25T20:22:50.272576",
+        "source": "Hacker News"
     }
 ]
