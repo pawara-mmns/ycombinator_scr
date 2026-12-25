@@ -524254,5 +524254,11 @@
         "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
         "timestamp": "2026-12-25T20:22:50.272726",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "timestamp": "2026-12-25T20:22:50.272747",
+        "source": "Hacker News"
     }
 ]
