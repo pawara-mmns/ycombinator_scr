@@ -524320,5 +524320,11 @@
         "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
         "timestamp": "2026-12-25T20:22:50.332598",
         "source": "Hacker News"
+    },
+    {
+        "title": "A local dashboard for Claude Code sessions",
+        "url": "https://github.com/mkh01/agent-supervisor",
+        "timestamp": "2026-12-25T20:22:50.332643",
+        "source": "Hacker News"
     }
 ]
