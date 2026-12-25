@@ -524056,5 +524056,11 @@
         "url": "https://quesma.com/blog/backdooring-open-weight-models/",
         "timestamp": "2026-12-25T14:57:28.147696",
         "source": "Hacker News"
+    },
+    {
+        "title": "Microsoft Rebuilt Windows 11 Photos Gallery as a 600MB WebView2 App",
+        "url": "https://www.windowslatest.com/2026/12/24/microsoft-used-claude-to-rebuild-a-built-in-windows-11-app-as-a-web-app-not-native-winui-and-part-of-its-code-is-called-vibephotos/",
+        "timestamp": "2026-12-25T14:57:28.147717",
+        "source": "Hacker News"
     }
 ]
