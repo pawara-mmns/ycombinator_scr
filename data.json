@@ -524332,5 +524332,11 @@
         "url": "https://news.ycombinator.com/item?id=51053406",
         "timestamp": "2026-12-25T20:22:50.332676",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rattle Types to all languages, without need for Rust",
+        "url": "https://github.com/punnerud/rattle-types",
+        "timestamp": "2026-12-25T20:22:50.332706",
+        "source": "Hacker News"
     }
 ]
