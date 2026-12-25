@@ -524110,5 +524110,11 @@
         "url": "https://canorelle.life",
         "timestamp": "2026-12-25T14:57:28.147884",
         "source": "Hacker News"
+    },
+    {
+        "title": "Measuring 26 Open-Source GitLab CI Pipelines (Mesa, VLC, QEMU, KiCad, PipeWire)",
+        "url": "https://wakeci.dev/blog/measuring-26-open-source-gitlab-ci-pipelines",
+        "timestamp": "2026-12-25T14:57:28.147903",
+        "source": "Hacker News"
     }
 ]
