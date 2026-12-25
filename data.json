@@ -523648,5 +523648,11 @@
         "url": "https://twitter.com/Tracking_Power/status/2134578872318357782",
         "timestamp": "2026-12-25T00:57:25.334960",
         "source": "Hacker News"
+    },
+    {
+        "title": "New Floating Point Parsing/Formatting Implementation",
+        "url": "https://ziglang.org/devlog/2026/?2026-12-24#2026-12-24",
+        "timestamp": "2026-12-25T00:57:25.334982",
+        "source": "Hacker News"
     }
 ]
