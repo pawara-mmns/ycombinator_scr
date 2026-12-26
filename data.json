@@ -525544,5 +525544,11 @@
         "url": "https://erwinflaming.ca/mars",
         "timestamp": "2026-12-26T22:11:43.328019",
         "source": "Hacker News"
+    },
+    {
+        "title": "FTLC: A C++ compiler that is 40 times faster than GCC",
+        "url": "https://twitter.com/lemire/status/2136901692126118051",
+        "timestamp": "2026-12-26T22:11:43.328034",
+        "source": "Hacker News"
     }
 ]
