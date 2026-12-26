@@ -525676,5 +525676,11 @@
         "url": "https://www.youtube.com/watch?v=dtqK4oeLp70",
         "timestamp": "2026-12-26T22:11:43.328366",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Aetheria – Wrapping QUIC in RFC 7983 WebRTC (Stun/DTLS/SRTP)",
+        "url": "https://github.com/nxvr443/Aetheria",
+        "timestamp": "2026-12-26T22:11:43.328380",
+        "source": "Hacker News"
     }
 ]
