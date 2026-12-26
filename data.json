@@ -524578,5 +524578,11 @@
         "url": "https://news.ycombinator.com/item?id=51055495",
         "timestamp": "2026-12-26T00:20:15.954294",
         "source": "Hacker News"
+    },
+    {
+        "title": "AMD Zen 1-4 CPUs to get performance boost after 67 lines of Linux code deleted",
+        "url": "https://www.tomshardware.com/software/linux/amd-zen-1-to-zen-4-cpus-to-get-performance-boost-after-67-lines-of-linux-code-deleted-certain-memory-operations-up-to-8-percent-faster-with-no-new-code-added",
+        "timestamp": "2026-12-26T00:20:15.954312",
+        "source": "Hacker News"
     }
 ]
