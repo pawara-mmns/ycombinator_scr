@@ -525466,5 +525466,11 @@
         "url": "https://news.ycombinator.com/item?id=51063995",
         "timestamp": "2026-12-26T18:21:52.302953",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why Aside Stops Clicking: Inside Aside's CLI, MCP Server, and Sandboxed REPL",
+        "url": "https://gist.github.com/laudebugs/ddfd3f39500e035b9586268d4bca178a",
+        "timestamp": "2026-12-26T18:21:52.302974",
+        "source": "Hacker News"
     }
 ]
