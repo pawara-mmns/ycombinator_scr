@@ -525478,5 +525478,11 @@
         "url": "https://ukpirateradio.co.uk/",
         "timestamp": "2026-12-26T22:11:43.206023",
         "source": "Hacker News"
+    },
+    {
+        "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "timestamp": "2026-12-26T22:11:43.206042",
+        "source": "Hacker News"
     }
 ]
