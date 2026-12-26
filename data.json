@@ -524608,5 +524608,11 @@
         "url": "https://boardroomplay.com/",
         "timestamp": "2026-12-26T00:20:15.954379",
         "source": "Hacker News"
+    },
+    {
+        "title": "One weird trick to start services like Postgres faster on GitHub Actions",
+        "url": "https://island94.org/2026/12/one-weird-trick-to-start-services-like-postgres-faster-on-github-actions",
+        "timestamp": "2026-12-26T00:20:15.954397",
+        "source": "Hacker News"
     }
 ]
