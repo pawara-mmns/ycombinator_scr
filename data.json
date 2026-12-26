@@ -524560,5 +524560,11 @@
         "url": "https://www.mk.co.kr/en/it/12243031",
         "timestamp": "2026-12-26T00:20:15.954224",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: B-gres a PostgreSQL client written in blood",
+        "url": "https://github.com/areai51/b-gres",
+        "timestamp": "2026-12-26T00:20:15.954258",
+        "source": "Hacker News"
     }
 ]
