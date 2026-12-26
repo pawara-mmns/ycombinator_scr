@@ -525244,5 +525244,11 @@
         "url": "https://cosyai.org/cooperative-self-hosting/",
         "timestamp": "2026-12-26T18:21:52.095978",
         "source": "Hacker News"
+    },
+    {
+        "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+        "url": "https://github.com/bazelbuild/bazel/issues/32824",
+        "timestamp": "2026-12-26T18:21:52.096019",
+        "source": "Hacker News"
     }
 ]
