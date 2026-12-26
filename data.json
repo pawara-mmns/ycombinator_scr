@@ -525196,5 +525196,11 @@
         "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
         "timestamp": "2026-12-26T18:21:52.095703",
         "source": "Hacker News"
+    },
+    {
+        "title": "We are investigating a security incident affecting the Gem platform",
+        "url": "https://status.gem.com",
+        "timestamp": "2026-12-26T18:21:52.095725",
+        "source": "Hacker News"
     }
 ]
