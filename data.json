@@ -524968,5 +524968,11 @@
         "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
         "timestamp": "2026-12-26T13:31:42.811990",
         "source": "Hacker News"
+    },
+    {
+        "title": "Glibc cbrt is not monotonic",
+        "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic",
+        "timestamp": "2026-12-26T13:31:42.812012",
+        "source": "Hacker News"
     }
 ]
