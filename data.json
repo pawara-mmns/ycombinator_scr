@@ -525250,5 +525250,11 @@
         "url": "https://github.com/bazelbuild/bazel/issues/32824",
         "timestamp": "2026-12-26T18:21:52.096019",
         "source": "Hacker News"
+    },
+    {
+        "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
+        "url": "https://arxiv.org/abs/1507.05724",
+        "timestamp": "2026-12-26T18:21:52.096094",
+        "source": "Hacker News"
     }
 ]
