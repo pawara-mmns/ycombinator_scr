@@ -525328,5 +525328,11 @@
         "url": "https://www.makeartwithpython.com/blog/building-a-skateboard-that-talks-trash/",
         "timestamp": "2026-12-26T18:21:52.302460",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Vessel – A React framework with a native HTTP server written in Blood",
+        "url": "https://github.com/handotdev/vessel",
+        "timestamp": "2026-12-26T18:21:52.302480",
+        "source": "Hacker News"
     }
 ]
