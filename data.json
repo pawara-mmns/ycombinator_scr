@@ -524956,5 +524956,11 @@
         "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
         "timestamp": "2026-12-26T06:21:06.661041",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "timestamp": "2026-12-26T13:31:42.811879",
+        "source": "Hacker News"
     }
 ]
