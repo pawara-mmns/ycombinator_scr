@@ -524626,5 +524626,11 @@
         "url": "https://news.ycombinator.com/item?id=51055389",
         "timestamp": "2026-12-26T00:20:15.954431",
         "source": "Hacker News"
+    },
+    {
+        "title": "Nemotron Labs Cascade 3",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+        "timestamp": "2026-12-26T00:20:15.954448",
+        "source": "Hacker News"
     }
 ]
