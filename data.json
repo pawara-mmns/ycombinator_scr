@@ -525190,5 +525190,11 @@
         "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
         "timestamp": "2026-12-26T18:21:52.095681",
         "source": "Hacker News"
+    },
+    {
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "timestamp": "2026-12-26T18:21:52.095703",
+        "source": "Hacker News"
     }
 ]
