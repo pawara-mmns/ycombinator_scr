@@ -524722,5 +524722,11 @@
         "url": "https://lemire.me/blog/2026/12/24/the-pull-request-explosion/",
         "timestamp": "2026-12-26T00:20:15.954699",
         "source": "Hacker News"
+    },
+    {
+        "title": "SlabLLM – Run 95B–763B MoE LLMs on a 32GB CPU-only laptop via NVMe slab paging",
+        "url": "https://github.com/MlkBlk-IT/SlabLLM/releases/tag/v5.1.0-christmas",
+        "timestamp": "2026-12-26T00:20:15.954716",
+        "source": "Hacker News"
     }
 ]
