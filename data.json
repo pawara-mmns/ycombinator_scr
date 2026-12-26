@@ -525604,5 +525604,11 @@
         "url": "https://downdetector.fr/en/status/cloudflare/",
         "timestamp": "2026-12-26T22:11:43.328166",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents",
+        "url": "https://github.com/addisonhuddy/kite",
+        "timestamp": "2026-12-26T22:11:43.328179",
+        "source": "Hacker News"
     }
 ]
