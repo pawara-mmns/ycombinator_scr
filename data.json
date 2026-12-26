@@ -525130,5 +525130,11 @@
         "url": "https://openchamber.dev/blog/claude-code-skills/",
         "timestamp": "2026-12-26T13:31:43.016858",
         "source": "Hacker News"
+    },
+    {
+        "title": "In Java HFT Systems, Average GC Pause Time Is a Dangerous Metric",
+        "url": "https://javarevisited.substack.com/p/why-average-gc-pause-time-is-almost",
+        "timestamp": "2026-12-26T13:31:43.016880",
+        "source": "Hacker News"
     }
 ]
