@@ -525226,5 +525226,11 @@
         "url": "https://news.ycombinator.com/item?id=51063238",
         "timestamp": "2026-12-26T18:21:52.095917",
         "source": "Hacker News"
+    },
+    {
+        "title": "Moonotype: A font that runs Lua",
+        "url": "https://moonotype.jross.dev/",
+        "timestamp": "2026-12-26T18:21:52.095938",
+        "source": "Hacker News"
     }
 ]
