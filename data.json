@@ -525232,5 +525232,11 @@
         "url": "https://moonotype.jross.dev/",
         "timestamp": "2026-12-26T18:21:52.095938",
         "source": "Hacker News"
+    },
+    {
+        "title": "My blog does not have DNSSEC any more",
+        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+        "timestamp": "2026-12-26T18:21:52.095958",
+        "source": "Hacker News"
     }
 ]
