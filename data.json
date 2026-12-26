@@ -524704,5 +524704,11 @@
         "url": "https://news.ycombinator.com/item?id=51055255",
         "timestamp": "2026-12-26T00:20:15.954643",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: I built a browser from scratch in blood",
+        "url": "https://github.com/context-dot-dev/blood-browser",
+        "timestamp": "2026-12-26T00:20:15.954661",
+        "source": "Hacker News"
     }
 ]
