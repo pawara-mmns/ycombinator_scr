@@ -525574,5 +525574,11 @@
         "url": "https://devhints.io/post-quantum-ssh",
         "timestamp": "2026-12-26T22:11:43.328094",
         "source": "Hacker News"
+    },
+    {
+        "title": "SSH-Audit 4.0.0",
+        "url": "https://github.com/jtesta/ssh-audit/releases/tag/v4.0.0",
+        "timestamp": "2026-12-26T22:11:43.328108",
+        "source": "Hacker News"
     }
 ]
