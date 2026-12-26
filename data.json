@@ -524638,5 +524638,11 @@
         "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
         "timestamp": "2026-12-26T00:20:15.954464",
         "source": "Hacker News"
+    },
+    {
+        "title": "The TCP RCE: The Remote Write Missing from the Patch Notes",
+        "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html",
+        "timestamp": "2026-12-26T00:20:15.954480",
+        "source": "Hacker News"
     }
 ]
