@@ -525310,5 +525310,11 @@
         "url": "https://github.com/owls-on-wires/involve",
         "timestamp": "2026-12-26T18:21:52.302399",
         "source": "Hacker News"
+    },
+    {
+        "title": "Shrinking Ruby Memory Part 2: ISeqs",
+        "url": "https://byroot.github.io/ruby/performance/2026/12/26/shrinking-memory-iseq-constant-body.html",
+        "timestamp": "2026-12-26T18:21:52.302420",
+        "source": "Hacker News"
     }
 ]
