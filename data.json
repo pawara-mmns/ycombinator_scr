@@ -526192,5 +526192,11 @@
         "url": "https://tinyapps.org/",
         "timestamp": "2026-12-27T14:47:15.092489",
         "source": "Hacker News"
+    },
+    {
+        "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "timestamp": "2026-12-27T14:47:15.092503",
+        "source": "Hacker News"
     }
 ]
