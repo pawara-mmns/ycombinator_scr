@@ -525748,5 +525748,11 @@
         "url": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e",
         "timestamp": "2026-12-27T01:28:40.778695",
         "source": "Hacker News"
+    },
+    {
+        "title": "NextKDE: A Quickshell desktop based on KDE Plasma",
+        "url": "https://github.com/NextKde/NextKde",
+        "timestamp": "2026-12-27T01:28:40.778727",
+        "source": "Hacker News"
     }
 ]
