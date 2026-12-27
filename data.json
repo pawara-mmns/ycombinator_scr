@@ -526846,5 +526846,11 @@
         "url": "https://www.youtube.com/watch?v=pqeJFYwnkjE",
         "timestamp": "2026-12-27T23:02:16.696853",
         "source": "Hacker News"
+    },
+    {
+        "title": "Smol Cifar: Classifying CIFAR-10 in 225 bytes of NumPy",
+        "url": "https://arkaung.github.io/smol-cifar/",
+        "timestamp": "2026-12-27T23:02:16.696878",
+        "source": "Hacker News"
     }
 ]
