@@ -526066,5 +526066,11 @@
         "url": "https://geturtext.com/",
         "timestamp": "2026-12-27T07:35:46.840650",
         "source": "Hacker News"
+    },
+    {
+        "title": "Rails Retry Storms: Why Backoff Needs Jitter",
+        "url": "https://kevinsaison.wordpress.com/2026/12/26/rails-retry-storms-backoff-jitter/",
+        "timestamp": "2026-12-27T07:35:46.840665",
+        "source": "Hacker News"
     }
 ]
