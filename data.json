@@ -526558,5 +526558,11 @@
         "url": "https://news.ycombinator.com/item?id=51076899",
         "timestamp": "2026-12-27T19:17:33.782715",
         "source": "Hacker News"
+    },
+    {
+        "title": "HNSW vs. IVF: recall, speed and memory measured in one engine",
+        "url": "https://serenedb.com/blog/hnsw-vs-ivf",
+        "timestamp": "2026-12-27T19:17:33.782734",
+        "source": "Hacker News"
     }
 ]
