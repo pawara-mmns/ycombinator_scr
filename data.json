@@ -526156,5 +526156,11 @@
         "url": "https://www.groundcover.com/blog/migrating-our-chart-library-from-svg-to-canvas-again",
         "timestamp": "2026-12-27T07:35:46.840931",
         "source": "Hacker News"
+    },
+    {
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "timestamp": "2026-12-27T14:47:15.092355",
+        "source": "Hacker News"
     }
 ]
