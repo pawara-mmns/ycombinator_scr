@@ -526774,5 +526774,11 @@
         "url": "https://kolektiva.social/@LeftistLawyer/117860677066229492",
         "timestamp": "2026-12-27T23:02:16.696543",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zero-float cross-ISA LoRA across x86-64,CUDA sm_89, and Apple Silicon (0 FP)",
+        "url": "https://www.alexpruteanu.cloud/blog/kingfisher-synapse-git-zero-float-lora/",
+        "timestamp": "2026-12-27T23:02:16.696576",
+        "source": "Hacker News"
     }
 ]
