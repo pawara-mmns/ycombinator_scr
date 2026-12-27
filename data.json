@@ -526264,5 +526264,11 @@
         "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
         "timestamp": "2026-12-27T14:47:15.218384",
         "source": "Hacker News"
+    },
+    {
+        "title": "A Linux sound driver bug that silences the Android emulator's microphone",
+        "url": "https://www.mobileboost.io/post/android-emulator-microphone-silent",
+        "timestamp": "2026-12-27T14:47:15.218399",
+        "source": "Hacker News"
     }
 ]
