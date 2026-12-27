@@ -525868,5 +525868,11 @@
         "url": "https://startscreen.gg/",
         "timestamp": "2026-12-27T01:28:40.779365",
         "source": "Hacker News"
+    },
+    {
+        "title": "What Happens When PMM Goes Down? Testing PMM High Availability",
+        "url": "https://www.percona.com/blog/what-happens-when-pmm-goes-down-testing-pmm-high-availability/",
+        "timestamp": "2026-12-27T01:28:40.779397",
+        "source": "Hacker News"
     }
 ]
