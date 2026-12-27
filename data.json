@@ -526414,5 +526414,11 @@
         "url": "https://github.com/gonzalop/hago",
         "timestamp": "2026-12-27T14:47:15.218745",
         "source": "Hacker News"
+    },
+    {
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "timestamp": "2026-12-27T19:17:33.725623",
+        "source": "Hacker News"
     }
 ]
