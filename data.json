@@ -526318,5 +526318,11 @@
         "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/",
         "timestamp": "2026-12-27T14:47:15.218512",
         "source": "Hacker News"
+    },
+    {
+        "title": "A sparse optimizer for 2.5x faster LLM fine-tuning on Apple Silicon",
+        "url": "https://twitter.com/danveloper/status/2136945603066130838",
+        "timestamp": "2026-12-27T14:47:15.218526",
+        "source": "Hacker News"
     }
 ]
