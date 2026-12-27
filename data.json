@@ -526150,5 +526150,11 @@
         "url": "https://www.gutenberg.org/files/36541/36541-h/36541-h.htm",
         "timestamp": "2026-12-27T07:35:46.840914",
         "source": "Hacker News"
+    },
+    {
+        "title": "Why we still use SVG after moving our charts to Canvas",
+        "url": "https://www.groundcover.com/blog/migrating-our-chart-library-from-svg-to-canvas-again",
+        "timestamp": "2026-12-27T07:35:46.840931",
+        "source": "Hacker News"
     }
 ]
