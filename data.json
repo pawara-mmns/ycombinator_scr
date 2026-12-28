@@ -527428,5 +527428,11 @@
         "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
         "timestamp": "2026-12-28T21:08:12.825117",
         "source": "Hacker News"
+    },
+    {
+        "title": "Beyond the Git bottleneck: scaling Git on any server",
+        "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+        "timestamp": "2026-12-28T21:08:12.825138",
+        "source": "Hacker News"
     }
 ]
