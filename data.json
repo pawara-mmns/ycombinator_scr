@@ -527386,5 +527386,11 @@
         "url": "https://github.com/LayoutXML/Umber-Finch-check",
         "timestamp": "2026-12-28T21:08:12.824945",
         "source": "Hacker News"
+    },
+    {
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "timestamp": "2026-12-28T21:08:12.824968",
+        "source": "Hacker News"
     }
 ]
