@@ -527512,5 +527512,11 @@
         "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
         "timestamp": "2026-12-28T21:08:12.825470",
         "source": "Hacker News"
+    },
+    {
+        "title": "Google finds year-old root backdoor in Debian's Anacron packages",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "timestamp": "2026-12-28T21:08:12.954064",
+        "source": "Hacker News"
     }
 ]
