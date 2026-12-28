@@ -527506,5 +527506,11 @@
         "url": "https://www.nethack.org/common/index.html",
         "timestamp": "2026-12-28T21:08:12.825429",
         "source": "Hacker News"
+    },
+    {
+        "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+        "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+        "timestamp": "2026-12-28T21:08:12.825470",
+        "source": "Hacker News"
     }
 ]
