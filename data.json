@@ -527620,5 +527620,11 @@
         "url": "https://nethack.balsa.info/",
         "timestamp": "2026-12-28T21:08:12.954482",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: ZipSR-AdamW v0.2.10 – 3B full FT in 11 GiB and Blackwell PTX trilogy",
+        "url": "https://github.com/a2o-labs/zipsr-adamw",
+        "timestamp": "2026-12-28T21:08:12.954502",
+        "source": "Hacker News"
     }
 ]
