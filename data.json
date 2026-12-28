@@ -527236,5 +527236,11 @@
         "url": "https://karaa.dev/",
         "timestamp": "2026-12-28T10:33:31.845853",
         "source": "Hacker News"
+    },
+    {
+        "title": "Virtualized geometry for WebGPU, streamed from static HTTP hosting",
+        "url": "https://github.com/ericflo/webgpu-virtual-mesh",
+        "timestamp": "2026-12-28T10:33:31.845867",
+        "source": "Hacker News"
     }
 ]
