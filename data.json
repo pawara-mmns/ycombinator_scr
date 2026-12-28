@@ -527518,5 +527518,11 @@
         "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
         "timestamp": "2026-12-28T21:08:12.954064",
         "source": "Hacker News"
+    },
+    {
+        "title": "FrostPi – Visual VSCode for Pi Coding Agent, built around the Pi you use",
+        "url": "https://github.com/frostime/pi-vscode-ui",
+        "timestamp": "2026-12-28T21:08:12.954130",
+        "source": "Hacker News"
     }
 ]
