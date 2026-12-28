@@ -527560,5 +527560,11 @@
         "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
         "timestamp": "2026-12-28T21:08:12.954276",
         "source": "Hacker News"
+    },
+    {
+        "title": "Open-source AI trading bot running rule-based strategies vs. the market",
+        "url": "https://github.com/RenwayAILab/automated-ai-trading-bot",
+        "timestamp": "2026-12-28T21:08:12.954298",
+        "source": "Hacker News"
     }
 ]
