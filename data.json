@@ -527476,5 +527476,11 @@
         "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
         "timestamp": "2026-12-28T21:08:12.825303",
         "source": "Hacker News"
+    },
+    {
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+        "timestamp": "2026-12-28T21:08:12.825322",
+        "source": "Hacker News"
     }
 ]
