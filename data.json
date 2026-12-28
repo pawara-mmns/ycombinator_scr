@@ -526888,5 +526888,11 @@
         "url": "https://status.ansible.community",
         "timestamp": "2026-12-28T02:49:40.729611",
         "source": "Hacker News"
+    },
+    {
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+        "url": "https://echo.ls/smb1-ace/",
+        "timestamp": "2026-12-28T02:49:40.729648",
+        "source": "Hacker News"
     }
 ]
