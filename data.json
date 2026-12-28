@@ -527272,5 +527272,11 @@
         "url": "https://tech.slashdot.org/story/26/12/28/0210201/after-26-years-freenet-10-released",
         "timestamp": "2026-12-28T10:33:31.845940",
         "source": "Hacker News"
+    },
+    {
+        "title": "Our server attends every meeting and never pays attention: a WebRTC SFU in Go",
+        "url": "https://blog.busypeople.app/en/our-own-sfu-with-pion/",
+        "timestamp": "2026-12-28T10:33:31.845955",
+        "source": "Hacker News"
     }
 ]
