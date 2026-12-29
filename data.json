@@ -528226,5 +528226,11 @@
         "url": "https://github.com/everettjf/PocketNT",
         "timestamp": "2026-12-29T19:06:45.291844",
         "source": "Hacker News"
+    },
+    {
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "timestamp": "2026-12-29T19:06:45.291937",
+        "source": "Hacker News"
     }
 ]
