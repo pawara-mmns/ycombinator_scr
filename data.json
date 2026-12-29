@@ -528166,5 +528166,11 @@
         "url": "https://380kv.eu/",
         "timestamp": "2026-12-29T19:06:45.291396",
         "source": "Hacker News"
+    },
+    {
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "timestamp": "2026-12-29T19:06:45.291440",
+        "source": "Hacker News"
     }
 ]
