@@ -527902,5 +527902,11 @@
         "url": "https://hledger.gru.fi",
         "timestamp": "2026-12-29T03:40:17.229930",
         "source": "Hacker News"
+    },
+    {
+        "title": "Iris:Fast,portable(8MB),GPU-accelerated system monitor/disk analyzer for windows",
+        "url": "https://github.com/bluerockface/iris",
+        "timestamp": "2026-12-29T03:40:17.229947",
+        "source": "Hacker News"
     }
 ]
