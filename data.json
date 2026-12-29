@@ -527854,5 +527854,11 @@
         "url": "https://keir.is/revving",
         "timestamp": "2026-12-29T03:40:17.229785",
         "source": "Hacker News"
+    },
+    {
+        "title": "Typed Linting with TypeScript 7",
+        "url": "https://typescript-eslint.io/blog/native-typescript-backends/",
+        "timestamp": "2026-12-29T03:40:17.229801",
+        "source": "Hacker News"
     }
 ]
