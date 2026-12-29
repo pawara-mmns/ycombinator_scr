@@ -528100,5 +528100,11 @@
         "url": "https://danluu.com/nothing-works/",
         "timestamp": "2026-12-29T11:38:21.754839",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Delin, A static data notation implemented as JSON++ & YAML",
+        "url": "https://delin-lang.github.io/delin/",
+        "timestamp": "2026-12-29T11:38:21.754857",
+        "source": "Hacker News"
     }
 ]
