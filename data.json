@@ -528232,5 +528232,11 @@
         "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
         "timestamp": "2026-12-29T19:06:45.291937",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building a C++ Build System with C++ Modules Support",
+        "url": "https://ozgurakkurt.com/blog/cpp-build-system/",
+        "timestamp": "2026-12-29T19:06:45.291967",
+        "source": "Hacker News"
     }
 ]
