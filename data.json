@@ -528220,5 +528220,11 @@
         "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
         "timestamp": "2026-12-29T19:06:45.291812",
         "source": "Hacker News"
+    },
+    {
+        "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+        "url": "https://github.com/everettjf/PocketNT",
+        "timestamp": "2026-12-29T19:06:45.291844",
+        "source": "Hacker News"
     }
 ]
