@@ -529150,5 +529150,11 @@
         "url": "https://xrpc.sh/",
         "timestamp": "2026-12-30T15:22:28.330272",
         "source": "Hacker News"
+    },
+    {
+        "title": "Kubernetes v1.38: cutting allocations lifts Pod write ceiling 2.7x to 4,800 QPS",
+        "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+        "timestamp": "2026-12-30T15:22:28.330288",
+        "source": "Hacker News"
     }
 ]
