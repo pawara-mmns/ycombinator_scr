@@ -528550,5 +528550,11 @@
         "url": "https://melb.now/",
         "timestamp": "2026-12-30T00:31:35.189814",
         "source": "Hacker News"
+    },
+    {
+        "title": "How Postgres Gets Developed",
+        "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+        "timestamp": "2026-12-30T00:31:35.189845",
+        "source": "Hacker News"
     }
 ]
