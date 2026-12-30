@@ -528484,5 +528484,11 @@
         "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
         "timestamp": "2026-12-30T00:31:35.189219",
         "source": "Hacker News"
+    },
+    {
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "timestamp": "2026-12-30T00:31:35.189251",
+        "source": "Hacker News"
     }
 ]
