@@ -529024,5 +529024,11 @@
         "url": "https://arxiv.org/abs/2612.42643",
         "timestamp": "2026-12-30T15:22:28.222094",
         "source": "Hacker News"
+    },
+    {
+        "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+        "url": "https://github.com/xorvoid/sectorc",
+        "timestamp": "2026-12-30T15:22:28.222127",
+        "source": "Hacker News"
     }
 ]
