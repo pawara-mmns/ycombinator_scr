@@ -528808,5 +528808,11 @@
         "url": "https://altchan.org/hh/71",
         "timestamp": "2026-12-30T07:15:17.150730",
         "source": "Hacker News"
+    },
+    {
+        "title": "Building a joyful and extensive font-testing machine",
+        "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+        "timestamp": "2026-12-30T07:15:17.150793",
+        "source": "Hacker News"
     }
 ]
