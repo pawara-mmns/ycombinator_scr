@@ -529126,5 +529126,11 @@
         "url": "https://concordprotocol.org/",
         "timestamp": "2026-12-30T15:22:28.330205",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: MicroTorch – N-dimensional autograd, transformer primitives in Python",
+        "url": "https://github.com/YashrajMiyatra/microtorch",
+        "timestamp": "2026-12-30T15:22:28.330221",
+        "source": "Hacker News"
     }
 ]
