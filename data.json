@@ -529018,5 +529018,11 @@
         "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
         "timestamp": "2026-12-30T15:22:28.222060",
         "source": "Hacker News"
+    },
+    {
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "url": "https://arxiv.org/abs/2612.42643",
+        "timestamp": "2026-12-30T15:22:28.222094",
+        "source": "Hacker News"
     }
 ]
