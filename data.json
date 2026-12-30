@@ -529354,5 +529354,11 @@
         "url": "https://www.getoru.com/recall#refund",
         "timestamp": "2026-12-30T21:30:12.531592",
         "source": "Hacker News"
+    },
+    {
+        "title": "Exploiting LibreOffice once again: a dozen more logic bugs",
+        "url": "https://codean.io/2026/12/libreoffice-attack-paths/",
+        "timestamp": "2026-12-30T21:30:12.783049",
+        "source": "Hacker News"
     }
 ]
