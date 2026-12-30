@@ -529462,5 +529462,11 @@
         "url": "https://grace.egoist.dev/",
         "timestamp": "2026-12-30T21:30:12.783638",
         "source": "Hacker News"
+    },
+    {
+        "title": "PPI Computer Storage Device Manufacturing",
+        "url": "https://fred.stlouisfed.org/series/PCU334112334112",
+        "timestamp": "2026-12-30T21:30:12.783668",
+        "source": "Hacker News"
     }
 ]
