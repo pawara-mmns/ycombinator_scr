@@ -529390,5 +529390,11 @@
         "url": "https://nilcoast.com/blog/muxed/",
         "timestamp": "2026-12-30T21:30:12.783230",
         "source": "Hacker News"
+    },
+    {
+        "title": "A memory safe, (formally) verified rewrite of MS-DOS v4.0 to Slang",
+        "url": "https://github.com/meridionalislab/dos.sl",
+        "timestamp": "2026-12-30T21:30:12.783279",
+        "source": "Hacker News"
     }
 ]
