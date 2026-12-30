@@ -528748,5 +528748,11 @@
         "url": "https://navii.dev/",
         "timestamp": "2026-12-30T00:31:35.408137",
         "source": "Hacker News"
+    },
+    {
+        "title": "A JavaScript engine: V8, rewritten in Blood",
+        "url": "https://github.com/yvescomputer/v8-blood",
+        "timestamp": "2026-12-30T00:31:35.408168",
+        "source": "Hacker News"
     }
 ]
