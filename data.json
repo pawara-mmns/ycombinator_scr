@@ -528520,5 +528520,11 @@
         "url": "https://pentester.ca/blog/troomi",
         "timestamp": "2026-12-30T00:31:35.189521",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+        "url": "https://john-leitch.github.io/win31.html",
+        "timestamp": "2026-12-30T00:31:35.189653",
+        "source": "Hacker News"
     }
 ]
