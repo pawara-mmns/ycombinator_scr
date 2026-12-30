@@ -528898,5 +528898,11 @@
         "url": "https://news.ycombinator.com/item?id=51115301",
         "timestamp": "2026-12-30T07:15:17.366596",
         "source": "Hacker News"
+    },
+    {
+        "title": "Natemu: Full-system x86 emulation may not be slow at all",
+        "url": "https://github.com/ArArgon/natemu",
+        "timestamp": "2026-12-30T07:15:17.366632",
+        "source": "Hacker News"
     }
 ]
