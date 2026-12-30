@@ -528958,5 +528958,11 @@
         "url": "https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a",
         "timestamp": "2026-12-30T07:15:17.366950",
         "source": "Hacker News"
+    },
+    {
+        "title": "VettedDeal",
+        "url": "https://vetteddeal.com/.well-known/ai-catalog.json",
+        "timestamp": "2026-12-30T07:15:17.366982",
+        "source": "Hacker News"
     }
 ]
