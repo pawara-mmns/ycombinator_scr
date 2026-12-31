@@ -530266,5 +530266,11 @@
         "url": "https://winc.si/",
         "timestamp": "2026-12-31T16:47:23.713100",
         "source": "Hacker News"
+    },
+    {
+        "title": "ZeroLattice: 95B MoE at 333 tok/s and 2M context on one RTX 5090",
+        "url": "https://github.com/EncodexLabs/ZeroLattice",
+        "timestamp": "2026-12-31T16:47:23.713123",
+        "source": "Hacker News"
     }
 ]
