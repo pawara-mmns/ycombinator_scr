@@ -529930,5 +529930,11 @@
         "url": "https://whisperai.dev/offline-audio-to-text",
         "timestamp": "2026-12-31T08:44:50.865179",
         "source": "Hacker News"
+    },
+    {
+        "title": "An EDSL for AI Systems to Build Agentic Clusters Using Declarative Workflows",
+        "url": "https://github.com/ghetea-patrick/murf",
+        "timestamp": "2026-12-31T08:44:50.865232",
+        "source": "Hacker News"
     }
 ]
