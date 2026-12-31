@@ -529870,5 +529870,11 @@
         "url": "https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/",
         "timestamp": "2026-12-31T08:44:50.864900",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Evmlift – compile deployed EVM bytecode to native code, in Rust",
+        "url": "https://github.com/evmlift/evmlift",
+        "timestamp": "2026-12-31T08:44:50.864939",
+        "source": "Hacker News"
     }
 ]
