@@ -529966,5 +529966,11 @@
         "url": "https://www.sciencealert.com/after-more-than-a-century-this-concrete-can-still-mend-its-own-cracks",
         "timestamp": "2026-12-31T08:44:50.865363",
         "source": "Hacker News"
+    },
+    {
+        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+        "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+        "timestamp": "2026-12-31T08:44:50.865389",
+        "source": "Hacker News"
     }
 ]
