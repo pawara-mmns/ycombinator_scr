@@ -530242,5 +530242,11 @@
         "url": "https://github.com/freetonik/maiar",
         "timestamp": "2026-12-31T16:47:23.713012",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+        "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+        "timestamp": "2026-12-31T16:47:23.713034",
+        "source": "Hacker News"
     }
 ]
