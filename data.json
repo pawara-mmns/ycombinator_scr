@@ -530560,5 +530560,11 @@
         "url": "https://www.claimdepot.com/data-breach/eztaxreturn-2026-12",
         "timestamp": "2026-12-31T22:24:08.374140",
         "source": "Hacker News"
+    },
+    {
+        "title": "CrowdSec whitelists lots of potentially harmful IPs on default installs",
+        "url": "https://github.com/crowdsecurity/hub/issues/2102",
+        "timestamp": "2026-12-31T22:24:08.374171",
+        "source": "Hacker News"
     }
 ]
