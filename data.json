@@ -529726,5 +529726,11 @@
         "url": "https://superci.dev",
         "timestamp": "2026-12-31T01:51:29.275174",
         "source": "Hacker News"
+    },
+    {
+        "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+        "url": "https://github.com/Hilo-Inc/ai-cli-usage",
+        "timestamp": "2026-12-31T01:51:29.275204",
+        "source": "Hacker News"
     }
 ]
