@@ -529660,5 +529660,11 @@
         "url": "https://github.com/battlecorp/battlemat-atlas",
         "timestamp": "2026-12-31T01:51:29.274817",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers",
+        "url": "https://github.com/zacalex/ios-ota-deploy",
+        "timestamp": "2026-12-31T01:51:29.274854",
+        "source": "Hacker News"
     }
 ]
