@@ -530308,5 +530308,11 @@
         "url": "https://just-use-rsa-4096-and-stop-caring.com",
         "timestamp": "2026-12-31T16:47:23.713262",
         "source": "Hacker News"
+    },
+    {
+        "title": "Are we anacron-attack safe?",
+        "url": "https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/",
+        "timestamp": "2026-12-31T16:47:23.713287",
+        "source": "Hacker News"
     }
 ]
