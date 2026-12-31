@@ -529834,5 +529834,11 @@
         "url": "https://me.bertof.net/post/before-orbit-kubernetes-certification-evidence/",
         "timestamp": "2026-12-31T08:44:50.724840",
         "source": "Hacker News"
+    },
+    {
+        "title": "A lightweight and fast UDP to TCP obfuscator in Rust",
+        "url": "https://github.com/dndx/phantun",
+        "timestamp": "2026-12-31T08:44:50.725101",
+        "source": "Hacker News"
     }
 ]
