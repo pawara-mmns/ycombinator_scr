@@ -529924,5 +529924,11 @@
         "url": "https://profoundperspectives.org/pocket-book-production/",
         "timestamp": "2026-12-31T08:44:50.865153",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: Local WebGPU/WASM Whisper transcription and SRT editor in the browser",
+        "url": "https://whisperai.dev/offline-audio-to-text",
+        "timestamp": "2026-12-31T08:44:50.865179",
+        "source": "Hacker News"
     }
 ]
