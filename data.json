@@ -530350,5 +530350,11 @@
         "url": "https://twitter.com/thdxr/status/2138493207973376212",
         "timestamp": "2026-12-31T22:24:08.123537",
         "source": "Hacker News"
+    },
+    {
+        "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+        "url": "https://orlp.net/blog/anchorsort/",
+        "timestamp": "2026-12-31T22:24:08.123602",
+        "source": "Hacker News"
     }
 ]
