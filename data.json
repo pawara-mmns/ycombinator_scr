@@ -531346,5 +531346,11 @@
         "url": "https://frontier-rsi.org/",
         "timestamp": "2027-01-01T18:31:05.354728",
         "source": "Hacker News"
+    },
+    {
+        "title": "Claude retains access even after permission revoked on macOS",
+        "url": "https://news.ycombinator.com/item?id=51149924",
+        "timestamp": "2027-01-01T18:31:05.354743",
+        "source": "Hacker News"
     }
 ]
