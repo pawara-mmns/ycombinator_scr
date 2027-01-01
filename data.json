@@ -530812,5 +530812,11 @@
         "url": "https://news.ycombinator.com/item?id=51141749",
         "timestamp": "2027-01-01T02:58:10.607909",
         "source": "Hacker News"
+    },
+    {
+        "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+        "url": "https://cozec.github.io/silentdiff/",
+        "timestamp": "2027-01-01T02:58:10.607934",
+        "source": "Hacker News"
     }
 ]
