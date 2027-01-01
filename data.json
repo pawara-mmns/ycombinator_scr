@@ -530680,5 +530680,11 @@
         "url": "https://github.com/exoharness/firecracker-macos",
         "timestamp": "2027-01-01T02:58:10.403054",
         "source": "Hacker News"
+    },
+    {
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "timestamp": "2027-01-01T02:58:10.403174",
+        "source": "Hacker News"
     }
 ]
