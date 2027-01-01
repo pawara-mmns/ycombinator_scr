@@ -531214,5 +531214,11 @@
         "url": "https://bigwide.net/",
         "timestamp": "2027-01-01T18:31:05.286844",
         "source": "Hacker News"
+    },
+    {
+        "title": "DINO.mp4: A tiny vision model compiled to H.264",
+        "url": "https://github.com/dimentary/dino-mp4",
+        "timestamp": "2027-01-01T18:31:05.286873",
+        "source": "Hacker News"
     }
 ]
