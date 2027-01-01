@@ -531040,5 +531040,11 @@
         "url": "https://en.wikipedia.org/wiki/Twistlock",
         "timestamp": "2027-01-01T10:39:58.003871",
         "source": "Hacker News"
+    },
+    {
+        "title": "Zero external dependencies and Pure-Rust P2P",
+        "url": "https://xcr-credits.com",
+        "timestamp": "2027-01-01T10:39:58.003885",
+        "source": "Hacker News"
     }
 ]
