@@ -530656,5 +530656,11 @@
         "url": "https://pathguided.com/reports/workhorses",
         "timestamp": "2027-01-01T02:58:10.402943",
         "source": "Hacker News"
+    },
+    {
+        "title": "Plaud – Cybersecurity Incident",
+        "url": "https://security.plaud.ai/notice",
+        "timestamp": "2027-01-01T02:58:10.402965",
+        "source": "Hacker News"
     }
 ]
