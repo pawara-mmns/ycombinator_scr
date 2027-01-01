@@ -530908,5 +530908,11 @@
         "url": "https://paseo.sh/blog/first-year-of-paseo",
         "timestamp": "2027-01-01T10:39:57.824508",
         "source": "Hacker News"
+    },
+    {
+        "title": "Espix: A small Unix-like operating system for the ESP32",
+        "url": "https://github.com/RoanBrand/espix",
+        "timestamp": "2027-01-01T10:39:57.824537",
+        "source": "Hacker News"
     }
 ]
