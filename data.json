@@ -531052,5 +531052,11 @@
         "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo",
         "timestamp": "2027-01-01T10:39:58.003898",
         "source": "Hacker News"
+    },
+    {
+        "title": "VOOL Goblin – A 68K SLOC native AI workstation with zero NPM dependencies",
+        "url": "https://github.com/Parad0x-Labs/vool",
+        "timestamp": "2027-01-01T10:39:58.003911",
+        "source": "Hacker News"
     }
 ]
