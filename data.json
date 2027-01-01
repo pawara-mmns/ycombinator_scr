@@ -531184,5 +531184,11 @@
         "url": "https://github.com/idlehandsdev/the-bell",
         "timestamp": "2027-01-01T18:31:05.286721",
         "source": "Hacker News"
+    },
+    {
+        "title": "Functor, Applicative, Monad",
+        "url": "https://vitez.me/functor-applicative-monad",
+        "timestamp": "2027-01-01T18:31:05.286737",
+        "source": "Hacker News"
     }
 ]
