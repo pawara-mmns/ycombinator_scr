@@ -530854,5 +530854,11 @@
         "url": "https://news.ycombinator.com/item?id=51141577",
         "timestamp": "2027-01-01T02:58:10.608063",
         "source": "Hacker News"
+    },
+    {
+        "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "timestamp": "2027-01-01T10:39:57.824323",
+        "source": "Hacker News"
     }
 ]
