@@ -530734,5 +530734,11 @@
         "url": "https://hanker.app",
         "timestamp": "2027-01-01T02:58:10.607577",
         "source": "Hacker News"
+    },
+    {
+        "title": "Finding the training data your robot policy is missing",
+        "url": "https://rerun.com/blog/counterfactual-learning",
+        "timestamp": "2027-01-01T02:58:10.607598",
+        "source": "Hacker News"
     }
 ]
