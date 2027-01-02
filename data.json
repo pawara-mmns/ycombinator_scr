@@ -532138,5 +532138,11 @@
         "url": "https://zachholman.com/posts/double-shipping",
         "timestamp": "2027-01-02T12:57:56.656208",
         "source": "Hacker News"
+    },
+    {
+        "title": "ShowHN: LLM-h264 - A LLM running in your video decoder",
+        "url": "https://github.com/lusob/llm-h264",
+        "timestamp": "2027-01-02T12:57:56.656229",
+        "source": "Hacker News"
     }
 ]
