@@ -531490,5 +531490,11 @@
         "url": "https://arxiv.org/abs/2612.49265",
         "timestamp": "2027-01-02T00:08:45.836220",
         "source": "Hacker News"
+    },
+    {
+        "title": "Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+        "timestamp": "2027-01-02T00:08:45.836237",
+        "source": "Hacker News"
     }
 ]
