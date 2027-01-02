@@ -532060,5 +532060,11 @@
         "url": "https://windfall.jeffgeerling.com/",
         "timestamp": "2027-01-02T12:57:56.655915",
         "source": "Hacker News"
+    },
+    {
+        "title": "Serving LLMs on Local GPUs with SLO-Aware Remote Offloading",
+        "url": "https://blog.hybridinference.org/posts/nimbus-admission-control/",
+        "timestamp": "2027-01-02T12:57:56.655938",
+        "source": "Hacker News"
     }
 ]
