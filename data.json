@@ -532204,5 +532204,11 @@
         "url": "https://www.wired.com/story/exoskeletons-are-coming-for-your-knees/",
         "timestamp": "2027-01-02T12:57:56.656445",
         "source": "Hacker News"
+    },
+    {
+        "title": "Secureboot bypass using shim >=15.7",
+        "url": "https://www.openwall.com/lists/oss-security/2027/01/02/2",
+        "timestamp": "2027-01-02T12:57:56.656466",
+        "source": "Hacker News"
     }
 ]
