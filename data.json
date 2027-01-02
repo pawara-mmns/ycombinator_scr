@@ -532162,5 +532162,11 @@
         "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos",
         "timestamp": "2027-01-02T12:57:56.656300",
         "source": "Hacker News"
+    },
+    {
+        "title": "NIST deprecated P-256 and Ed25519. Previously it was 2035",
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition?googsrc=ai-uk",
+        "timestamp": "2027-01-02T12:57:56.656322",
+        "source": "Hacker News"
     }
 ]
