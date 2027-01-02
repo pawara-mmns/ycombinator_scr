@@ -531568,5 +531568,11 @@
         "url": "https://fil-c.org/legacy_capability_models",
         "timestamp": "2027-01-02T00:08:45.836527",
         "source": "Hacker News"
+    },
+    {
+        "title": "Outperforming Rust's HashMap with 300 Lines of C",
+        "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+        "timestamp": "2027-01-02T00:08:45.836558",
+        "source": "Hacker News"
     }
 ]
